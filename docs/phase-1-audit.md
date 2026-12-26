@@ -28,3 +28,16 @@ See `images/credits.json` for all 20 records, including element number, symbol, 
 ## Scope note
 
 The originally requested real photographs for the first 20 elements were not sourced. This branch implements a safe, abstract-illustration alternative. Chemistry data, factual use text, and the broader 118-element experience remain otherwise unchanged.
+
+## Dataset structural QA (Phase 3 preparation)
+
+A structural consistency pass was run against `data.js` on this branch:
+
+- [x] 118 element entries; atomic numbers form the uninterrupted sequence 1–118.
+- [x] English and Arabic names and symbols are present; no duplicate symbols were detected.
+- [x] Positive numeric atomic masses, numeric table coordinates, period values in 1–7, and category labels are present across the dataset.
+- [x] All 118 full-detail records exist.
+- [x] The bilingual string-pair fields `re`, `use`, `ind`, `hi`, `fa`, and `sa` each have complete non-empty English/Arabic entries for all 118 records.
+- [x] Image tuple conventions are consistent for the 97 records that have image metadata; 21 records intentionally omit the optional `img` tuple.
+
+This was a schema/consistency check, not an independent chemistry fact check or Arabic editorial review. Those require a qualified teacher/editor to validate source facts and terminology. No automated GitHub Actions CI checks were reported for the current PR head. Browser QA and live-site validation also remain outstanding, so the PR remains a draft.
