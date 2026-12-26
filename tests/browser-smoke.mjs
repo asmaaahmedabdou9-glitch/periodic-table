@@ -197,6 +197,19 @@ try {
   assert.equal(tableAccessibility.count, 118, 'accessibility checks should cover all 118 element tiles');
   assert.ok(tableAccessibility.named, 'every element tile should expose an accessible name');
   assert.ok(tableAccessibility.names.some(name => name.includes('Hydrogen')), 'English tile names should include element names');
+
+  // Accessible tile names must follow the selected language and page direction.
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
+  assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
+  const arabicTileNames = await page.locator('.grid .tile').evaluateAll(tiles => tiles.map(tile => tile.getAttribute('aria-label')));
+  assert.equal(arabicTileNames.length, 118, 'Arabic accessibility names should cover all 118 element tiles');
+  assert.ok(arabicTileNames.every(name => Boolean(name?.trim())), 'every Arabic tile should expose a nonempty accessible name');
+  assert.ok(arabicTileNames.some(name => name.includes('هيدروجين')), 'Arabic tile names should use localized element names');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  assert.equal(await page.locator('html').getAttribute('dir'), 'ltr');
+
   assert.equal(await page.locator('main#m').count(), 1, 'the page should expose a main landmark');
   for (const selector of ['#home', '#ab', '#qz', '#cmp', '#pr', '#th', '#lg']) {
     const control = page.locator(selector);
