@@ -156,6 +156,8 @@ try {
   
   // Quiz answer and Next actions should be reachable and operable by keyboard in both languages.
   const checkQuizKeyboard = async language => {
+    await page.locator('#home').click();
+    await page.waitForURL(/#table$/);
     await page.locator('#qz').click();
     await page.waitForURL(/#quiz$/);
     const answer = page.locator('[data-z]').first();
