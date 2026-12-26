@@ -22,6 +22,8 @@ jobs:
         run: |
           npm install --no-save playwright
           npx playwright install --with-deps chromium
+      - name: Audit element image credit metadata and local assets
+        run: node tests/image-credit-audit.mjs
       - name: Start local static server
         run: |
           python -m http.server 4173 --bind 127.0.0.1 > /tmp/periodic-table-server.log 2>&1 &
