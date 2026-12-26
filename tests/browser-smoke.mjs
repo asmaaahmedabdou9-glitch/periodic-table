@@ -160,6 +160,7 @@ try {
     await page.waitForURL(/#table$/);
     await page.locator('#qz').click();
     await page.waitForURL(/#quiz$/);
+    await page.locator('[data-l="20"]').click(); // reset score and render a fresh question in the selected language
     const answer = page.locator('[data-z]').first();
     assert.equal(await answer.evaluate(el => el.tagName), 'BUTTON', `${language} quiz answers should use native buttons`);
     await answer.focus();
