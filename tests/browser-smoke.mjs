@@ -101,6 +101,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
   assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
   assert.equal(await page.locator('#ttl').textContent(), 'متحف العناصر');
+  await checkTabAccessibility('Arabic');
   const arabicTabs = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
     scrollWidth: el.scrollWidth,
