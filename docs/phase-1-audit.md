@@ -7,6 +7,7 @@
 - Added bilingual English/Arabic captions and alt text to `images/credits.json`.
 - Updated the element-page image tab to render local SVG assets with lazy loading and asynchronous decoding.
 - Updated README gallery credits/status wording.
+- Applied the approved Science Discovery Museum visual direction: museum-style card and tab polish, subtle depth, visible keyboard-focus rings, mobile adjustments, and restrained motion; preserved the indigo palette and existing font stack.
 - Kept the existing bilingual interface, LTR table layout, navigation, and other interactive features intact in the proposed changes.
 - `main` has not been changed by this implementation branch.
 
