@@ -85,6 +85,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .nuc{width:40px;height:40px;box-shadow:0 0 0 5px #f59e0b30}
 .ring{border-width:2.5px}
 .ring s{width:11px;height:11px;margin:-5.5px;box-shadow:0 0 0 2px #ec489920}
+
+/* Step 1: harden the element banner against narrow phone widths (including RTL). */
+@media(max-width:480px){
+  .element-banner{width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+  .element-banner .element-title,
+  .element-banner figure{width:100%;max-width:100%;min-width:0;flex:0 1 auto;}
+  .element-banner .element-title h2{width:100%;min-width:0;}
+  .element-banner .hero{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;white-space:nowrap;}
+  .element-banner .element-name{width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal;}
+  .element-banner figure{display:flex;flex-direction:column;align-items:center;}
+  .element-banner img{width:clamp(88px,30vw,112px);height:clamp(88px,30vw,112px);max-width:100%;flex:0 0 auto;}
+  .element-banner figcaption{width:100%;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty;}
+}
 </style></head><body>
 <header><h1 id="ttl"></h1><button id="home"></button><button id="ab"></button><button id="qz"></button><button id="pr"></button><button id="th" aria-label="Dark mode / الوضع الداكن">◐</button><button id="lg"></button></header><main id="m"></main><div id="peek" hidden></div>
 <script src="data.js"></script><script>
