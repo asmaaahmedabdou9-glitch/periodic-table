@@ -213,6 +213,29 @@ try {
   const focusStyle = await page.locator('#home').evaluate(el => getComputedStyle(el).outlineStyle);
   assert.notEqual(focusStyle, 'none', 'focused header control should retain a visible outline');
 
+
+  // Image delivery regression checks: retain lazy loading, async decoding and useful alt text.
+  await page.locator('#home').click();
+  await page.waitForURL(/#table$/);
+  const welcomeImage = await page.locator('.welcome img').evaluate(img => ({
+    alt: img.getAttribute('alt'), loading: img.getAttribute('loading'), decoding: img.getAttribute('decoding'),
+    source: img.getAttribute('src')
+  }));
+  assert.ok(welcomeImage.alt?.trim(), 'welcome illustration should have meaningful alternative text');
+  assert.equal(welcomeImage.loading, 'lazy', 'welcome illustration should load lazily');
+  assert.equal(welcomeImage.decoding, 'async', 'welcome illustration should decode asynchronously');
+  assert.ok(welcomeImage.source?.startsWith('assets/'), 'welcome illustration should use a repository-local asset');
+  await page.locator('.grid [data-z="1"]').click();
+  await page.waitForURL(/#el-h$/);
+  const elementImage = await page.locator('.element-banner img').evaluate(img => ({
+    alt: img.getAttribute('alt'), loading: img.getAttribute('loading'), decoding: img.getAttribute('decoding'),
+    source: img.getAttribute('src')
+  }));
+  assert.ok(elementImage.alt?.trim(), 'element banner artwork should have alternative text');
+  assert.equal(elementImage.loading, 'lazy', 'element banner artwork should load lazily');
+  assert.equal(elementImage.decoding, 'async', 'element banner artwork should decode asynchronously');
+  assert.ok(elementImage.source, 'element banner artwork should have a source');
+
   // Reduced-motion preference is honored.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const transitionDuration = await page.locator('#lg').evaluate(el => getComputedStyle(el).transitionDuration);
