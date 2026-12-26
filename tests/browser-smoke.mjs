@@ -141,6 +141,46 @@ try {
   await page.waitForURL(/#atom$/);
   await page.locator('[data-k="n"][data-d="1"]').click();
   assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 2'));
+  // Atom-builder controls must support native keyboard activation and preserve focus.
+  const protonPlus = page.locator('[data-k="p"][data-d="1"]');
+  await protonPlus.focus();
+  assert.notEqual(await protonPlus.evaluate(el => getComputedStyle(el).outlineStyle), 'none', 'atom-builder plus control should show keyboard focus');
+  await page.keyboard.press('Enter');
+  assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 3'), 'Enter on proton plus should update the atom mass');
+  assert.equal(await page.evaluate(() => document.activeElement?.dataset.k), 'p', 'atom-builder rerender should restore focus to the activated control');
+  await page.keyboard.press('Enter');
+  assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 4'), 'repeated Enter should continue activating the focused proton control');
+  await page.locator('[data-k="p"][data-d="-1"]').focus();
+  await page.keyboard.press('Enter');
+  assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 3'), 'keyboard decrement should update atom mass');
+  
+  // Quiz answer and Next actions should be reachable and operable by keyboard in both languages.
+  const checkQuizKeyboard = async language => {
+    await page.locator('#home').click();
+    await page.waitForURL(/#table$/);
+    await page.locator('#qz').click();
+    await page.waitForURL(/#quiz$/);
+    await page.locator('[data-l="20"]').click(); // reset score and render a fresh question in the selected language
+    const answer = page.locator('[data-z]').first();
+    assert.equal(await answer.evaluate(el => el.tagName), 'BUTTON', `${language} quiz answers should use native buttons`);
+    await answer.focus();
+    assert.notEqual(await answer.evaluate(el => getComputedStyle(el).outlineStyle), 'none', `${language} focused answer should show a visible outline`);
+    await page.keyboard.press('Enter');
+    assert.ok(await page.locator('[data-z]').evaluateAll(els => els.every(el => el.disabled)), `${language} keyboard answer should disable choices after submission`);
+    const next = page.locator('#nx');
+    assert.equal(await next.isVisible(), true, `${language} answer submission should reveal Next`);
+    assert.equal(await page.evaluate(() => document.activeElement?.id), 'nx', `${language} answer submission should move focus to Next`);
+    await page.keyboard.press('Enter');
+    assert.ok((await page.locator('body').innerText()).includes('2/10'), `${language} Enter on Next should advance to question two`);
+  };
+  await checkQuizKeyboard('English');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
+  await checkQuizKeyboard('Arabic');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  await page.locator('#home').click();
+  await page.waitForURL(/#table$/);
 
   // Laptop: periodic table grid should fit the 1280×800 viewport without horizontal or vertical clipping.
   await page.setViewportSize({ width: 1280, height: 800 });
