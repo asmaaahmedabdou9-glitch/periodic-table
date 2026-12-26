@@ -29,7 +29,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
 
   // Hash navigation and detail tabs.
-  await page.locator('[data-z="1"]').click();
+  await page.locator('.grid [data-z="1"]').click();
   await page.waitForURL(/#el-h$/);
   assert.ok(await page.locator('[role="tablist"] [role="tab"]').count() === 10);
   await page.locator('[data-i="2"]').click();
@@ -50,7 +50,7 @@ try {
 
   // Reduced-motion preference is honored by the existing CSS rule.
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  const transitionDuration = await page.locator('#ft').evaluate(el => getComputedStyle(el).transitionDuration);
+  const transitionDuration = await page.locator('#lg').evaluate(el => getComputedStyle(el).transitionDuration);
   assert.ok(transitionDuration.split(',').every(value => parseFloat(value) === 0), 'reduced motion should disable transitions');
   assert.deepEqual(errors, [], 'page should not emit uncaught JavaScript errors');
 
