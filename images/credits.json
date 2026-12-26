@@ -651,7 +651,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Iron element.jpg",
+        "caption": {
+          "en": "Pieces of pure iron metal.",
+          "ar": "قطع من فلز الحديد النقي."
+        },
+        "alt": {
+          "en": "Pieces of pure iron metal.",
+          "ar": "قطع من فلز الحديد النقي."
+        },
+        "creator": "W. Oelen",
+        "source": "https://commons.wikimedia.org/wiki/File:Iron_element.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 27,
@@ -673,7 +689,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Cobalt Sample.jpg",
+        "caption": {
+          "en": "A sample of pure cobalt, shown at approximately one centimeter wide.",
+          "ar": "عينة من الكوبالت النقي، بعرض يقارب سنتيمترًا واحدًا."
+        },
+        "alt": {
+          "en": "A sample of pure cobalt, shown at approximately one centimeter wide.",
+          "ar": "عينة من الكوبالت النقي، بعرض يقارب سنتيمترًا واحدًا."
+        },
+        "creator": "Tim Denholm",
+        "source": "https://commons.wikimedia.org/wiki/File:Cobalt_Sample.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 28,
@@ -695,7 +727,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Nickel metal.jpg",
+        "caption": {
+          "en": "A nickel crystal beside a one-cubic-centimeter reference cube.",
+          "ar": "بلورة من النيكل بجوار مكعب مرجعي حجمه سنتيمتر مكعب واحد."
+        },
+        "alt": {
+          "en": "A nickel crystal beside a one-cubic-centimeter reference cube.",
+          "ar": "بلورة من النيكل بجوار مكعب مرجعي حجمه سنتيمتر مكعب واحد."
+        },
+        "creator": "范皓程",
+        "source": "https://commons.wikimedia.org/wiki/File:Nickel_metal.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 29,
@@ -717,7 +765,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Copper.jpg",
+        "caption": {
+          "en": "A natural copper nugget specimen.",
+          "ar": "عينة كتلية من النحاس الطبيعي."
+        },
+        "alt": {
+          "en": "A natural copper nugget specimen.",
+          "ar": "عينة كتلية من النحاس الطبيعي."
+        },
+        "creator": "Jurii",
+        "source": "https://commons.wikimedia.org/wiki/File:Copper.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 30,
@@ -739,7 +803,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Zinc sample.jpg",
+        "caption": {
+          "en": "Zinc granules on a watch glass.",
+          "ar": "حبيبات الزنك على زجاجة ساعة."
+        },
+        "alt": {
+          "en": "Zinc granules on a watch glass.",
+          "ar": "حبيبات الزنك على زجاجة ساعة."
+        },
+        "creator": "Nefronus",
+        "source": "https://commons.wikimedia.org/wiki/File:Zinc_sample.jpg",
+        "license": "CC0 1.0 (public-domain dedication)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 31,
