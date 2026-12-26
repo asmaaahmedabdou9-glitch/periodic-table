@@ -42,7 +42,19 @@ header button:hover{background:#ffffff24;transform:translateY(-1px)}
 .hero{box-shadow:inset 0 0 0 1px #1e1b4b18,0 4px 12px #1e1b4b12}
 .card img[loading=lazy]{display:block;margin-inline:auto;border:1px solid var(--museum-line);background:color-mix(in srgb,var(--museum-violet) 6%,var(--card));padding:8px}
 button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
-@media(max-width:480px){.card{padding:12px;border-radius:14px}.tabs button{padding:7px 10px}}
+@media(max-width:480px){
+  header{padding:6px 8px;gap:4px}
+  header h1{flex:1 0 100%;font-size:1.12rem;margin:0}
+  header button{padding:5px 8px;min-height:44px}
+  main{padding:8px 8px 130px}
+  .scroll{padding:4px 0}
+  .grid{--t:40px;gap:2px;margin:0;width:max-content}
+  .tile{min-width:40px;min-height:50px}
+  .tile b{font-size:1rem}
+  .tile small{font-size:.5rem}
+  .card{padding:12px;border-radius:14px}
+  .tabs button{padding:7px 10px}
+}
 </style></head><body>
 <header><h1 id="ttl"></h1><button id="home"></button><button id="ab"></button><button id="qz"></button><button id="pr"></button><button id="th" aria-label="Dark mode / الوضع الداكن">◐</button><button id="lg"></button></header><main id="m"></main><div id="peek" hidden></div>
 <script src="data.js"></script><script>
