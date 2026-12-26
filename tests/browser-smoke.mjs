@@ -64,6 +64,27 @@ try {
   await page.locator('#lg').click();
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
   assert.equal(await page.locator('[role="tablist"] [role="tab"]').count(), 10);
+  const checkTabAccessibility = async language => {
+    const semantics = await page.locator('[role="tablist"]').evaluate(el => {
+      const tabs = [...el.querySelectorAll('[role="tab"]')];
+      const selected = tabs.filter(tab => tab.getAttribute('aria-selected') === 'true');
+      return {
+        tablistCount: document.querySelectorAll('[role="tablist"]').length,
+        tabCount: tabs.length,
+        named: tabs.every(tab => Boolean(tab.textContent?.trim())),
+        selectedCount: selected.length,
+        selectedIndex: selected.length === 1 ? selected[0].dataset.i : null,
+        panelCount: document.querySelectorAll('[role="tabpanel"]').length
+      };
+    });
+    assert.equal(semantics.tablistCount, 1, `${language} element view should expose one tablist`);
+    assert.equal(semantics.tabCount, 10, `${language} tablist should expose all ten tabs`);
+    assert.ok(semantics.named, `${language} tabs should have accessible names`);
+    assert.equal(semantics.selectedCount, 1, `${language} should mark exactly one tab selected`);
+    assert.equal(semantics.selectedIndex, '0', `${language} should initially select Overview`);
+    assert.equal(semantics.panelCount, 1, `${language} should expose one tabpanel`);
+  };
+  await checkTabAccessibility('English');
   const tabLayout = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
     scrollWidth: el.scrollWidth,
@@ -80,6 +101,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
   assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
   assert.equal(await page.locator('#ttl').textContent(), 'متحف العناصر');
+  await checkTabAccessibility('Arabic');
   const arabicTabs = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
     scrollWidth: el.scrollWidth,
