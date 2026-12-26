@@ -5,6 +5,7 @@ import { resolve } from 'node:path';
 const creditsPath = resolve('images/credits.json');
 const credits = JSON.parse(readFileSync(creditsPath, 'utf8'));
 assert.ok(Array.isArray(credits.assets), 'credits.json should contain an assets array');
+assert.match(credits.description, /all 118 element gallery illustrations/i, 'credits description should accurately cover all 118 elements');
 assert.equal(credits.assets.length, 118, 'image credit metadata should cover all 118 elements');
 
 const symbols = new Set();
