@@ -11,5 +11,5 @@ A static website with no build step, database or tracking.
 ## Credits and status
 - Element data: [Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON), CC BY-SA 3.0, modified (Arabic names, extra text, comparison values).
 - Comparison values: [mendeleev](https://github.com/lmmentel/mendeleev).
-- Photos load from Wikimedia Commons and images-of-elements.com; each is credited on its element page. An internet connection is needed.
+- All 118 element gallery entries use local, abstract educational SVG illustrations (not photographs or depictions of material samples); bilingual captions, alt text, and asset provenance are recorded in `images/credits.json`.
 - Descriptive text is a draft for teacher review. Full pages: all 118 elements.
