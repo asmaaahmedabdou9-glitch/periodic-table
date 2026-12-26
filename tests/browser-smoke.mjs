@@ -247,6 +247,21 @@ try {
     await page.locator('#compare-swap').click();
     assert.equal(await page.locator('#compare-a').inputValue(), '26', 'swap should move second selection to first');
     assert.equal(await page.locator('#compare-b').inputValue(), '8', 'swap should move first selection to second');
+    // Native comparison actions remain keyboard reachable with visible focus.
+    const swap = page.locator('#compare-swap');
+    await swap.focus();
+    assert.notEqual(await swap.evaluate(el => getComputedStyle(el).outlineStyle), 'none', 'comparison swap should show a visible focus outline');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#compare-a').inputValue(), '8', 'keyboard swap should restore the first selection');
+    assert.equal(await page.locator('#compare-b').inputValue(), '26', 'keyboard swap should restore the second selection');
+    const reset = page.locator('#compare-reset');
+    await reset.focus();
+    assert.notEqual(await reset.evaluate(el => getComputedStyle(el).outlineStyle), 'none', 'comparison reset should show a visible focus outline');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#compare-a').inputValue(), '1', 'Enter on reset should restore Hydrogen');
+    assert.equal(await page.locator('#compare-b').inputValue(), '2', 'Enter on reset should restore Helium');
+    await page.locator('#compare-a').selectOption('8');
+    await page.locator('#compare-b').selectOption('26');
     await page.locator('#lg').click();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
     assert.ok((await page.locator('h2').first().innerText()).includes('قارن'), 'Arabic comparison heading should be localized');
