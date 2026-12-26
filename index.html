@@ -98,6 +98,32 @@ button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visibl
   .element-banner img{width:clamp(88px,30vw,112px);height:clamp(88px,30vw,112px);max-width:100%;flex:0 0 auto;}
   .element-banner figcaption{width:100%;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty;}
 }
+
+/* Step 4: compact the laptop home layout and scale the complete periodic grid to short screens. */
+@media(min-width:1100px) and (max-height:850px){
+  .welcome{grid-template-columns:minmax(0,1fr) 72px;gap:8px;padding:8px;margin:4px auto 6px}
+  .welcome h2{font-size:1.2rem;line-height:1.2}
+  .welcome p{font-size:.78rem;line-height:1.3;margin:3px 0 6px}
+  .welcome img{width:64px;height:64px;padding:3px}
+  .welcome figcaption{display:none}
+  .welcome-actions{gap:4px}
+  .welcome-actions button{min-height:40px;padding:4px 8px;font-size:.75rem}
+  .grid,.fit .grid{--t:min(calc((100vw - 90px)/18),calc((100vh - 430px)/12.5));gap:2px}
+  .grid{margin:auto}
+  .tile{min-width:0;min-height:0;padding:0}
+  .tile b{font-size:calc(var(--t)*.55)}
+  .tile small,.tile i{display:none}
+  .legend{gap:3px;margin:3px 0}
+  .legend span{font-size:.68rem;padding:0 4px}
+  main>p{margin:3px 0;font-size:.72rem}
+}
+
+/* Step 5: atom builder educational visualization and gentle motion. */
+.atom{animation:atom-slow-spin 48s linear infinite}
+@keyframes atom-slow-spin{from{rotate:0deg}to{rotate:360deg}}
+.nuc{display:flex;align-content:center;align-items:center;justify-content:center;gap:2px;flex-wrap:wrap;padding:5px;overflow:hidden}
+.nuc-dot{width:5px;height:5px;flex:0 0 5px;border:0}
+.nuc-dot.proton{background:#ec4899}.nuc-dot.neutron{background:#4f46e5}
 </style></head><body>
 <header><h1 id="ttl"></h1><button id="home"></button><button id="ab"></button><button id="qz"></button><button id="pr"></button><button id="th" aria-label="Dark mode / الوضع الداكن">◐</button><button id="lg"></button></header><main id="m"></main><div id="peek" hidden></div>
 <script src="data.js"></script><script>
@@ -121,7 +147,7 @@ const norm=s=>s.toLowerCase().replace(/[أإآ]/g,'ا').trim();
 const match=e=>{const q=norm(Q);return !q||(/^\d+$/.test(q)?e.z==q:e.s.toLowerCase()==q||norm(e.en).includes(q)||norm(e.ar).includes(q))};
 function paint(){$('#tl').textContent=K(T||0.001).replace('0.001','0');m.querySelectorAll('.tile').forEach(b=>{const e=D[b.dataset.z-1],s=S[state(e)];b.classList.toggle('dim',!match(e));b.querySelector('i').textContent=cat(e)[2]+' '+s[2];b.setAttribute('aria-label',`${name(e)}, ${e.z}, ${t(cat(e)[0],cat(e)[1])}, ${t(s[0],s[1])}`)})}
 function peek(e){const p=$('#peek');p.hidden=false;p.dataset.z=e.z;p.innerHTML=`<b>${e.z} ${e.s}</b><span>${name(e)}<br>${t(cat(e)[0],cat(e)[1])}, ${t(S[state(e)][0],S[state(e)][1])}</span><a class="btn" href="#el-${e.s.toLowerCase()}">${t('Open','افتح')}</a>`}
-function model(sh,p=1,n=0){return `<div class="stage" tabindex="0" aria-label="${t('Simplified atom model; drag or use arrow keys','نموذج مبسط للذرة؛ اسحب أو استخدم الأسهم')}"><div class="atom"><span class="nuc" role="img" aria-label="${t(`${p} protons and ${n} neutrons`,`${p} بروتون و${n} نيوترون`)}"><i class="nuc-dot proton"></i><i class="nuc-dot neutron"></i></span>${sh.map((n,i)=>{const d=75+i*34;return `<span class="ring" style="width:${d}px;height:${d}px">${Array.from({length:n},(_,j)=>{const a=j/n*6.283;return `<s style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"></s>`}).join('')}</span>`}).join('')}</div></div><small>${t('Protons: ','البروتونات: ')}<bdi>${p}</bdi> · ${t('Neutrons: ','النيوترونات: ')}<bdi>${n}</bdi><br>${t('Simplified model, not to scale. Electrons per shell: ','نموذج مبسط وليس بمقياس حقيقي. الإلكترونات في كل مستوى: ')}${sh.join(', ')}</small>`}
+function model(sh,p=1,n=0){const size=Math.min(180,Math.max(56,Math.sqrt(p+n)*7)),dots=Array.from({length:p},()=>'<i class="nuc-dot proton"></i>').join('')+Array.from({length:n},()=>'<i class="nuc-dot neutron"></i>').join('');return `<div class="stage" tabindex="0" aria-label="${t('Simplified atom model; drag or use arrow keys','نموذج مبسط للذرة؛ اسحب أو استخدم الأسهم')}"><div class="atom"><span class="nuc" role="img" aria-label="${t(`${p} protons and ${n} neutrons`,`${p} بروتون و${n} نيوترون`)}" style="width:${size}px;height:${size}px">${dots}</span>${sh.map((n,i)=>{const d=75+i*34;return `<span class="ring" style="width:${d}px;height:${d}px">${Array.from({length:n},(_,j)=>{const a=j/n*6.283;return `<s style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"></s>`}).join('')}</span>`}).join('')}</div></div><small>${t('Protons: ','البروتونات: ')}<bdi>${p}</bdi> · ${t('Neutrons: ','النيوترونات: ')}<bdi>${n}</bdi><br>${t('Simplified model, not to scale. Electrons per shell: ','نموذج مبسط وليس بمقياس حقيقي. الإلكترونات في كل مستوى: ')}${sh.join(', ')}</small>`}
 function spin(){const s=m.querySelector('.stage');if(!s)return;let x=55,z=0,d;const set=()=>s.firstChild.style.transform=`rotateX(${x}deg) rotateZ(${z}deg)`;s.onpointerdown=e=>{d=e;s.setPointerCapture(e.pointerId)};s.onpointerup=()=>d=null;s.onpointermove=e=>{if(!d)return;z+=(e.clientX-d.clientX)*.5;x-=(e.clientY-d.clientY)*.5;d=e;set()};s.onkeydown=e=>{const k={ArrowLeft:[0,-5],ArrowRight:[0,5],ArrowUp:[5,0],ArrowDown:[-5,0]}[e.key];if(k){e.preventDefault();x+=k[0];z+=k[1];set()}}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
 const V=(e,k,v)=>v==null?v:v+(e.alt?.[k]?t('; second source: ','؛ مصدر ثانٍ: ')+e.alt[k]:'')+(e.unc?.includes(k)?t(' (predicted or unconfirmed)',' (متوقعة أو غير مؤكدة)'):'')+(e.sub&&k!='d'?t(' (turns straight from solid to gas at normal pressure)',' (يتحول من صلب إلى غاز مباشرة عند الضغط العادي)'):'');
@@ -153,9 +179,15 @@ const body=[()=>dl([['Name','الاسم',name(e)],['Symbol','الرمز',e.s],['
 const nav=(z,l)=>{const x=D[(z+117)%118];return `<a class="btn" href="#el-${x.s.toLowerCase()}">${l}: ${x.s}</a>`};
 m.innerHTML=`<article class="card"><div class="bar">${nav(e.z-1,t('Previous','السابق'))}${nav(e.z+1,t('Next','التالي'))}</div><div class="element-banner"><div class="element-title"><h2><span class="hero ${cls(e)}">${e.s}</span><span class="element-name">${name(e)}</span></h2><small>${t('Element gallery illustration','رسم توضيحي للعنصر')}</small></div><figure><img src="${esc(e.img[1])}" alt="${esc(imgCaption(e))}" loading="lazy" decoding="async"><figcaption>${t('Project artwork · not a sample photograph','رسم المشروع · ليس صورة لعينة')}</figcaption></figure></div><div class="tabs" role="tablist">${TABS.map((n,i)=>`<button role="tab" aria-selected="${i==tab}" data-i="${i}">${t(...n)}</button>`).join('')}</div><section role="tabpanel">${body[tab]()}</section><hr><small>${t('Sources: data from Periodic-Table-JSON (CC BY-SA 3.0), with melting point, boiling point and density compared with the mendeleev database. Not yet checked directly against these references. Atomic weights follow the IUPAC CIAAW 2024 standard atomic-weight table; bracketed mass numbers are used for elements without standard atomic weights. Values are displayed in unified notation. Text is a draft for teacher review.','المصادر: البيانات من Periodic-Table-JSON (رخصة CC BY-SA 3.0) وقورنت درجات الانصهار والغليان والكثافة بقاعدة mendeleev، ولم تُدقَّق بعد بهذه المراجع مباشرة. النص مسودة لمراجعة المعلم.')}${links}</small></article>`;
 m.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{tab=+b.dataset.i;page(e);m.querySelector(`[data-i="${tab}"]`).focus()});spin()}
-function atom(){const e=D[A.p-1],q=A.p-A.e;m.innerHTML=`<div class="card"><h2>${t('Build an atom','ابنِ ذرة')}</h2>${[['p','Protons','البروتونات',118],['n','Neutrons','النيوترونات',180],['e','Electrons','الإلكترونات',118]].map(([k,a,b,x])=>`<div class="bar"><b style="min-width:8em">${t(a,b)}: ${A[k]}</b><button data-k="${k}" data-d="-1" data-x="${x}" aria-label="− ${t(a,b)}">−</button><button data-k="${k}" data-d="1" data-x="${x}" aria-label="+ ${t(a,b)}">+</button></div>`).join('')}
-<h3 aria-live="polite">${e?`${name(e)}-${A.p+A.n} (${e.s}), ${q?t('ion, charge ','أيون، شحنته ')+`<bdi>${q>0?'+':''}${q}</bdi>`:t('neutral atom','ذرة متعادلة')}`:t('Add a proton to make an element','أضف بروتوناً لتكوين عنصر')}</h3><small>${t('Not every combination exists in nature.','ليست كل التركيبات موجودة في الطبيعة.')}</small>${e&&!q?model(e.sh,A.p,A.n):''}<p>${t('Mass number = protons + neutrons: ','عدد الكتلة = البروتونات + النيوترونات: ')}<bdi>${A.p+A.n}</bdi></p><small>${t('Nuclear stability depends on the balance of particles in the nucleus. This simplified activity does not predict whether a particular nucleus is stable.','يعتمد استقرار النواة على توازن الجسيمات داخلها. هذا النشاط المبسط لا يتنبأ باستقرار نواة بعينها.')}</small></div>`;
-m.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const{k,d,x}=b.dataset;A[k]=Math.max(0,Math.min(+x,A[k]+ +d));atom();m.querySelector(`[data-k="${k}"][data-d="${d}"]`).focus()});spin()}
+const stabilityCache={};
+function csvRow(line){const out=[];let field='',quoted=false;for(let i=0;i<line.length;i++){const c=line[i];if(c=='"'&&quoted&&line[i+1]=='"'){field+='"';i++}else if(c=='"')quoted=!quoted;else if(c==','&&!quoted){out.push(field);field=''}else field+=c}out.push(field);return out}
+async function isotopeStability(mass,symbol){const key=mass+symbol.toLowerCase();if(stabilityCache[key])return stabilityCache[key];stabilityCache[key]=(async()=>{try{const params=new URLSearchParams({fields:'ground_states',nuclides:key}),response=await fetch('https://nds.iaea.org/relnsd/v1/data?'+params.toString(),{headers:{Accept:'text/csv'}});if(!response.ok)throw Error('IAEA request failed');const rows=(await response.text()).trim().split(/\\r?\\n/);if(rows.length<2)return 'unknown';const headers=csvRow(rows[0]),values=csvRow(rows[1]),i=headers.indexOf('half_life');if(i<0||!values[i])return 'unknown';const halfLife=values[i].trim();if(halfLife.toUpperCase()=='STABLE')return 'stable';return Number.isFinite(Number(halfLife))&&Number(halfLife)>0?'radioactive':'unknown'}catch(error){return 'unknown'}})();return stabilityCache[key]}
+function atom(){const e=D[A.p-1],q=A.p-A.e,mass=A.p+A.n;const shells=[...(e?.sh||[])];let delta=A.e-A.p;if(delta<0){for(let i=shells.length-1;i>=0&&delta<0;i--){const take=Math.min(shells[i],-delta);shells[i]-=take;delta+=take}}else if(delta>0){if(shells.length)shells[shells.length-1]+=delta;else shells.push(delta)}const displayShells=shells.filter(n=>n>0);
+m.innerHTML=`<div class="card"><h2>${t('Build an atom','ابنِ ذرة')}</h2>${[['p','Protons','البروتونات',118],['n','Neutrons','النيوترونات',180],['e','Electrons','الإلكترونات',118]].map(([k,a,b,x])=>`<div class="bar"><b style="min-width:8em">${t(a,b)}: ${A[k]}</b><button data-k="${k}" data-d="-1" data-x="${x}" aria-label="− ${t(a,b)}">−</button><button data-k="${k}" data-d="1" data-x="${x}" aria-label="+ ${t(a,b)}">+</button></div>`).join('')}
+<h3 aria-live="polite">${e?`${name(e)}-${mass} (${e.s}), ${q?t('ion, charge ','أيون، شحنته ')+`<bdi>${q>0?'+':''}${q}</bdi>`:t('neutral atom','ذرة متعادلة')}`:t('Add a proton to make an element','أضف بروتوناً لتكوين عنصر')}</h3><small>${t('Not every combination exists in nature.','ليست كل التركيبات موجودة في الطبيعة.')}</small>${e?model(displayShells,A.p,A.n):''}<p>${t('Mass number = protons + neutrons: ','عدد الكتلة = البروتونات + النيوترونات: ')}<bdi>${mass}</bdi></p><p id="nuclear-status" data-nuclide="${mass}${e?e.s.toLowerCase():''}" aria-live="polite">${t('Checking isotope status…','جارٍ التحقق من حالة النظير…')}</p><small>${t('Source: IAEA LiveChart of Nuclides (evaluated nuclear data).','المصدر: مخطط النظائر التابع للوكالة الدولية للطاقة الذرية (بيانات نووية مُقيّمة).')} <a href="https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html" target="_blank" rel="noopener">${t('Open IAEA LiveChart','افتح مخطط النظائر')}</a></small><small>${t('The nucleus and electron-shell drawing is simplified and not to scale.','رسم النواة ومستويات الإلكترونات مبسط وغير مرسوم بمقياس حقيقي.')}</small></div>`;
+m.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const{k,d,x}=b.dataset;A[k]=Math.max(0,Math.min(+x,A[k]+ +d));atom();m.querySelector(`[data-k="${k}"][data-d="${d}"]`).focus()});spin();
+if(e)isotopeStability(mass,e.s).then(status=>{const el=$('#nuclear-status');if(!el||el.dataset.nuclide!==mass+e.s.toLowerCase())return;el.textContent=status=='stable'?t('Status: stable isotope.','الحالة: نظير مستقر.'):status=='radioactive'?t('Status: radioactive isotope.','الحالة: نظير مشع.'):t('Status: not known from the available data.','الحالة: غير معروفة من البيانات المتاحة.');});else $('#nuclear-status').textContent=t('Add a proton to identify an isotope.','أضف بروتوناً لتحديد النظير.')}
+
 let lv=20;
 function quiz(){const lvs=`<div class="bar">${[[20,'Easy: 1–20','سهل: 1–20'],[54,'Medium: 1–54','متوسط: 1–54'],[118,'Hard: all 118','صعب: كل العناصر']].map(([n,x,y])=>`<button data-l="${n}" aria-pressed="${n==lv}">${t(x,y)}</button>`).join('')}</div>`;
 const wire=()=>m.querySelectorAll('[data-l]').forEach(x=>x.onclick=()=>{lv=+x.dataset.l;score=[0,0];quiz()});
@@ -172,22 +204,3 @@ $('#th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.datas
 $('#pr').onclick=()=>{const on=document.body.classList.toggle('present');try{on?document.documentElement.requestFullscreen().catch(()=>{}):document.fullscreenElement&&document.exitFullscreen()}catch(e){}};
 onhashchange=()=>{tab=0;document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(render):render();scrollTo(0,0)};render();
 </script></body></html>
-
-/* Step 4: compact the laptop home layout and scale the complete periodic grid to short screens. */
-@media(min-width:1100px) and (max-height:850px){
-  .welcome{grid-template-columns:minmax(0,1fr) 72px;gap:8px;padding:8px;margin:4px auto 6px}
-  .welcome h2{font-size:1.2rem;line-height:1.2}
-  .welcome p{font-size:.78rem;line-height:1.3;margin:3px 0 6px}
-  .welcome img{width:64px;height:64px;padding:3px}
-  .welcome figcaption{display:none}
-  .welcome-actions{gap:4px}
-  .welcome-actions button{min-height:40px;padding:4px 8px;font-size:.75rem}
-  .grid,.fit .grid{--t:min(calc((100vw - 90px)/18),calc((100vh - 430px)/12.5));gap:2px}
-  .grid{margin:auto}
-  .tile{min-width:0;min-height:0;padding:0}
-  .tile b{font-size:calc(var(--t)*.55)}
-  .tile small,.tile i{display:none}
-  .legend{gap:3px;margin:3px 0}
-  .legend span{font-size:.68rem;padding:0 4px}
-  main>p{margin:3px 0;font-size:.72rem}
-}
