@@ -207,8 +207,9 @@ try {
   assert.ok(await page.locator('label[for="tp"]').count(), 'temperature slider should have an associated label');
 
   // Keyboard users can focus a named header control; visible focus styling is present in CSS.
-  await page.locator('#home').focus();
-  assert.equal(await page.evaluate(() => document.activeElement?.id), 'home', 'header control should be keyboard focusable');
+  await page.evaluate(() => document.activeElement?.blur());
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'home', 'header control should be reachable by keyboard tabbing');
   const focusStyle = await page.locator('#home').evaluate(el => getComputedStyle(el).outlineStyle);
   assert.notEqual(focusStyle, 'none', 'focused header control should retain a visible outline');
 
