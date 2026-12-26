@@ -1,0 +1,115 @@
+{
+  "description": "Curated Wikimedia Commons candidates for a future locally bundled photographic gallery pilot covering elements 21–25. This register records file-page attribution and license metadata only; these photographs are not yet downloaded or integrated into the website. Verify each file page and license again before redistribution.",
+  "assets": [
+    {
+      "atomic_number": 21,
+      "symbol": "Sc",
+      "name": {
+        "en": "Scandium",
+        "ar": "سكانديوم"
+      },
+      "commons_file": "Scandium crystal.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Scandium_crystal.jpg",
+      "creator": "范皓程",
+      "caption": {
+        "en": "Scandium crystals prepared by electrolysis.",
+        "ar": "بلورات سكانديوم محضّرة بالتحليل الكهربائي."
+      },
+      "alt": {
+        "en": "Photograph of scandium crystals.",
+        "ar": "صورة فوتوغرافية لبلورات السكانديوم."
+      },
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "Own work; Wikimedia Commons file page"
+    },
+    {
+      "atomic_number": 22,
+      "symbol": "Ti",
+      "name": {
+        "en": "Titanium",
+        "ar": "تيتانيوم"
+      },
+      "commons_file": "Titanium metal.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Titanium_metal.jpg",
+      "creator": "US government (Minerals in Your World / USGS and Mineral Information Institute project)",
+      "caption": {
+        "en": "A titanium metal sample, shown with a penny for scale.",
+        "ar": "عينة من فلز التيتانيوم مع عملة لإظهار الحجم."
+      },
+      "alt": {
+        "en": "Photograph of a titanium metal sample beside a penny.",
+        "ar": "صورة لعينة من فلز التيتانيوم بجانب عملة."
+      },
+      "license": "Public domain (US federal government work)",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Titanium_metal.jpg",
+      "source": "US government photo gallery; archived source cited on Commons"
+    },
+    {
+      "atomic_number": 23,
+      "symbol": "V",
+      "name": {
+        "en": "Vanadium",
+        "ar": "فاناديوم"
+      },
+      "commons_file": "Vanadium-pieces.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Vanadium-pieces.jpg",
+      "creator": "Jurii",
+      "caption": {
+        "en": "Pieces of pure vanadium with an oxide layer.",
+        "ar": "قطع من الفاناديوم النقي مع طبقة أكسيد."
+      },
+      "alt": {
+        "en": "Photograph of pieces of vanadium metal.",
+        "ar": "صورة لقطع من فلز الفاناديوم."
+      },
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "Chemical Elements – A Virtual Museum (images-of-elements.com); file page on Wikimedia Commons"
+    },
+    {
+      "atomic_number": 24,
+      "symbol": "Cr",
+      "name": {
+        "en": "Chromium",
+        "ar": "كروم"
+      },
+      "commons_file": "Chromium.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chromium.jpg",
+      "creator": "Jurii",
+      "caption": {
+        "en": "A sample of pure chromium metal.",
+        "ar": "عينة من فلز الكروم النقي."
+      },
+      "alt": {
+        "en": "Photograph of a piece of chromium metal.",
+        "ar": "صورة لقطعة من فلز الكروم."
+      },
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "Chemical Elements – A Virtual Museum (images-of-elements.com); file page on Wikimedia Commons"
+    },
+    {
+      "atomic_number": 25,
+      "symbol": "Mn",
+      "name": {
+        "en": "Manganese",
+        "ar": "منغنيز"
+      },
+      "commons_file": "Manganese element.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Manganese_element.jpg",
+      "creator": "W. Oelen",
+      "caption": {
+        "en": "Two pieces of manganese metal.",
+        "ar": "قطعتان من فلز المنغنيز."
+      },
+      "alt": {
+        "en": "Photograph showing two pieces of manganese metal.",
+        "ar": "صورة تُظهر قطعتين من فلز المنغنيز."
+      },
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "W. Oelen's science website; file page on Wikimedia Commons"
+    }
+  ]
+}
