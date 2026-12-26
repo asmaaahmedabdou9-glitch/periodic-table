@@ -148,13 +148,51 @@ try {
   await page.locator('#lg').click();
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
 
+  // Compare view: selectable elements, bilingual labels, and responsive layout at both target widths.
+  for (const width of [360, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.locator('#cmp').click();
+    await page.waitForURL(/#compare$/);
+    assert.equal(await page.locator('#compare-a').count(), 1, 'comparison should render the first element selector');
+    assert.equal(await page.locator('#compare-b').count(), 1, 'comparison should render the second element selector');
+    assert.equal(await page.locator('.compare-table tbody tr').count(), 9, 'comparison should display nine property rows');
+    const bounds = await page.locator('.compare-grid').evaluate(el => {
+      const r=el.getBoundingClientRect();
+      return {left:r.left,right:r.right,width:r.width,viewportWidth:innerWidth};
+    });
+    assert.ok(bounds.left >= 0 && bounds.right <= bounds.viewportWidth, `English comparison cards should stay within ${width}px viewport`);
+    await page.locator('#compare-a').selectOption('8');
+    await page.locator('#compare-b').selectOption('26');
+    assert.ok((await page.locator('#compare-results').innerText()).includes('Oxygen'), 'comparison should reflect selected element names');
+    assert.ok((await page.locator('#compare-results').innerText()).includes('Iron'), 'comparison should reflect both selected elements');
+    await page.locator('#compare-swap').click();
+    assert.equal(await page.locator('#compare-a').inputValue(), '26', 'swap should move second selection to first');
+    assert.equal(await page.locator('#compare-b').inputValue(), '8', 'swap should move first selection to second');
+    await page.locator('#lg').click();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
+    assert.ok((await page.locator('h2').first().innerText()).includes('قارن'), 'Arabic comparison heading should be localized');
+    assert.ok((await page.locator('#compare-results').innerText()).includes('أكسجين'), 'Arabic comparison should show localized element names');
+    const arabicBounds = await page.locator('.compare-grid').evaluate(el => {
+      const r=el.getBoundingClientRect();
+      return {left:r.left,right:r.right,viewportWidth:innerWidth};
+    });
+    assert.ok(arabicBounds.left >= 0 && arabicBounds.right <= arabicBounds.viewportWidth, `Arabic comparison cards should stay within ${width}px viewport`);
+    await page.locator('#lg').click();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+    await page.locator('#compare-reset').click();
+    assert.equal(await page.locator('#compare-a').inputValue(), '1', 'reset should restore Hydrogen');
+    assert.equal(await page.locator('#compare-b').inputValue(), '2', 'reset should restore Helium');
+    await page.locator('#home').click();
+    await page.waitForURL(/#table$/);
+  }
+
   // Reduced-motion preference is honored.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const transitionDuration = await page.locator('#lg').evaluate(el => getComputedStyle(el).transitionDuration);
   assert.ok(transitionDuration.split(',').every(value => parseFloat(value) === 0), 'reduced motion should disable transitions');
   assert.deepEqual(errors, [], 'page should not emit uncaught JavaScript errors');
 
-  console.log('PASS: 118 tiles, 360px English/Arabic compact welcome and stacked element banner, 1280×800 English/Arabic banner containment and home layout, phone tab sizing/tap targets, atom model, atom builder, laptop table fit, reduced motion.');
+  console.log('PASS: 118 tiles, 360px English/Arabic compact welcome and stacked element banner, 1280×800 English/Arabic banner containment and home layout, phone tab sizing/tap targets, atom model, atom builder, laptop table fit, bilingual comparison selectors/swap/reset and 360px/1280px containment, reduced motion.');
 } finally {
   await browser.close();
 }
