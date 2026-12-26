@@ -43,18 +43,36 @@ header button:hover{background:#ffffff24;transform:translateY(-1px)}
 .card img[loading=lazy]{display:block;margin-inline:auto;border:1px solid var(--museum-line);background:color-mix(in srgb,var(--museum-violet) 6%,var(--card));padding:8px}
 button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
 @media(max-width:480px){
-  header{padding:6px 8px;gap:4px}
-  header h1{flex:1 0 100%;font-size:1.12rem;margin:0}
-  header button{padding:5px 8px;min-height:44px}
-  main{padding:8px 8px 130px}
-  .scroll{padding:4px 0}
+  header{padding:5px 8px;gap:4px}
+  header h1{flex:1 0 100%;font-size:1rem;line-height:1.15;margin:0}
+  header button{padding:4px 6px;min-height:44px;font-size:.76rem}
+  main{padding:6px 8px 96px}
+  .bar{gap:6px}
+  .scroll{padding:3px 0}
   .grid{--t:40px;gap:2px;margin:0;width:max-content}
   .tile{min-width:40px;min-height:50px}
   .tile b{font-size:1rem}
   .tile small{font-size:.5rem}
-  .card{padding:12px;border-radius:14px}
-  .tabs button{padding:7px 10px}
+  .card{padding:10px;border-radius:14px}
+  .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:5px;overflow:visible}
+  .tabs button{white-space:normal;overflow-wrap:anywhere;min-width:0;width:100%;min-height:44px;padding:6px 7px;font-size:.82rem;line-height:1.2}
 }
+@media(min-width:481px) and (max-width:760px){
+  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
+  .tabs button{white-space:normal;min-width:0;min-height:44px}
+}
+@media(min-width:768px) and (max-height:850px){
+  main{padding:6px 10px 84px}
+  .grid{--t:min(calc((100vw - 90px)/18),calc((100vh - 300px)/12.5));gap:2px}
+  .legend{gap:4px;margin:4px 0}
+  .legend span{font-size:.72rem;padding:0 5px}
+  main>p{margin:4px 0;font-size:.8rem}
+  .bar{gap:6px}
+}
+.stage{height:clamp(320px,42vw,420px);max-width:620px;margin-inline:auto}
+.nuc{width:40px;height:40px;box-shadow:0 0 0 5px #f59e0b30}
+.ring{border-width:2.5px}
+.ring s{width:11px;height:11px;margin:-5.5px;box-shadow:0 0 0 2px #ec489920}
 </style></head><body>
 <header><h1 id="ttl"></h1><button id="home"></button><button id="ab"></button><button id="qz"></button><button id="pr"></button><button id="th" aria-label="Dark mode / الوضع الداكن">◐</button><button id="lg"></button></header><main id="m"></main><div id="peek" hidden></div>
 <script src="data.js"></script><script>
@@ -77,7 +95,7 @@ const norm=s=>s.toLowerCase().replace(/[أإآ]/g,'ا').trim();
 const match=e=>{const q=norm(Q);return !q||(/^\d+$/.test(q)?e.z==q:e.s.toLowerCase()==q||norm(e.en).includes(q)||norm(e.ar).includes(q))};
 function paint(){$('#tl').textContent=K(T||0.001).replace('0.001','0');m.querySelectorAll('.tile').forEach(b=>{const e=D[b.dataset.z-1],s=S[state(e)];b.classList.toggle('dim',!match(e));b.querySelector('i').textContent=cat(e)[2]+' '+s[2];b.setAttribute('aria-label',`${name(e)}, ${e.z}, ${t(cat(e)[0],cat(e)[1])}, ${t(s[0],s[1])}`)})}
 function peek(e){const p=$('#peek');p.hidden=false;p.dataset.z=e.z;p.innerHTML=`<b>${e.z} ${e.s}</b><span>${name(e)}<br>${t(cat(e)[0],cat(e)[1])}, ${t(S[state(e)][0],S[state(e)][1])}</span><a class="btn" href="#el-${e.s.toLowerCase()}">${t('Open','افتح')}</a>`}
-function model(sh){return `<div class="stage" tabindex="0" aria-label="${t('Simplified atom model; drag or use arrow keys','نموذج مبسط للذرة؛ اسحب أو استخدم الأسهم')}"><div class="atom"><span class="nuc"></span>${sh.map((n,i)=>{const d=60+i*30;return `<span class="ring" style="width:${d}px;height:${d}px">${Array.from({length:n},(_,j)=>{const a=j/n*6.283;return `<s style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"></s>`}).join('')}</span>`}).join('')}</div></div><small>${t('Simplified model, not to scale. Electrons per shell: ','نموذج مبسط وليس بمقياس حقيقي. الإلكترونات في كل مستوى: ')}${sh.join(', ')}</small>`}
+function model(sh){return `<div class="stage" tabindex="0" aria-label="${t('Simplified atom model; drag or use arrow keys','نموذج مبسط للذرة؛ اسحب أو استخدم الأسهم')}"><div class="atom"><span class="nuc"></span>${sh.map((n,i)=>{const d=75+i*34;return `<span class="ring" style="width:${d}px;height:${d}px">${Array.from({length:n},(_,j)=>{const a=j/n*6.283;return `<s style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"></s>`}).join('')}</span>`}).join('')}</div></div><small>${t('Simplified model, not to scale. Electrons per shell: ','نموذج مبسط وليس بمقياس حقيقي. الإلكترونات في كل مستوى: ')}${sh.join(', ')}</small>`}
 function spin(){const s=m.querySelector('.stage');if(!s)return;let x=55,z=0,d;const set=()=>s.firstChild.style.transform=`rotateX(${x}deg) rotateZ(${z}deg)`;s.onpointerdown=e=>{d=e;s.setPointerCapture(e.pointerId)};s.onpointerup=()=>d=null;s.onpointermove=e=>{if(!d)return;z+=(e.clientX-d.clientX)*.5;x-=(e.clientY-d.clientY)*.5;d=e;set()};s.onkeydown=e=>{const k={ArrowLeft:[0,-5],ArrowRight:[0,5],ArrowUp:[5,0],ArrowDown:[-5,0]}[e.key];if(k){e.preventDefault();x+=k[0];z+=k[1];set()}}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
 const V=(e,k,v)=>v==null?v:v+(e.alt?.[k]?t('; second source: ','؛ مصدر ثانٍ: ')+e.alt[k]:'')+(e.unc?.includes(k)?t(' (predicted or unconfirmed)',' (متوقعة أو غير مؤكدة)'):'')+(e.sub&&k!='d'?t(' (turns straight from solid to gas at normal pressure)',' (يتحول من صلب إلى غاز مباشرة عند الضغط العادي)'):'');
