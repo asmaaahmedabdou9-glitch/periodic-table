@@ -23,6 +23,7 @@ try {
   // Check the element-page tabs in both interface directions at phone width.
   await page.locator('.grid [data-z="1"]').click();
   await page.waitForURL(/#el-h$/);
+  await page.waitForSelector('[role="tablist"] [role="tab"]');
   assert.equal(await page.locator('[role="tablist"] [role="tab"]').count(), 10);
   const tabLayout = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
