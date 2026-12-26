@@ -1,8 +1,8 @@
-# Phase 1 — Gallery art for elements 1–20: implementation record
+# Phase 1–3 — Element gallery art for all 118 elements: implementation record
 
-## Implemented on `phase-1/safe-illustrations`
+## Implemented across `phase-1/safe-illustrations` and `phase-3/all-element-art`
 
-- Replaced the first 20 gallery image references with local SVG abstract educational artwork.
+- Added local SVG abstract educational artwork and image metadata for all 118 element gallery entries; Phase 3 extends coverage from elements 21–118.
 - Each asset uses the element symbol and atomic number with geometric motifs; artwork is explicitly non-realistic and does not depict a physical sample.
 - Added bilingual English/Arabic captions and alt text to `images/credits.json`.
 - Updated the element-page image tab to render local SVG assets with lazy loading and asynchronous decoding.
@@ -13,12 +13,12 @@
 
 ## Asset list and credit details
 
-See `images/credits.json` for all 20 records, including element number, symbol, bilingual name/caption/alt text, local asset path, and generated-artwork provenance. These are generated illustrations rather than licensed photographs, so there are no external source file pages or third-party license URLs.
+See `images/credits.json` for all 118 records, including element number, symbol, bilingual name/caption/alt text, local asset path, and generated-artwork provenance. These are generated illustrations rather than licensed photographs, so there are no external source file pages or third-party license URLs.
 
 ## Validation
 
-- [x] 20 local SVG files are present on this branch.
-- [x] 20 image records reference the local SVG paths in `data.js`.
+- [x] 118 local SVG files are present across the implementation branches.
+- [x] 118 image records reference local SVG paths in `data.js`.
 - [x] Bilingual alt text and captions are included in the credit records and the gallery image caption field.
 - [x] Gallery code recognizes local SVG paths and retains its existing support for openly licensed remote photo entries.
 - [ ] Browser visual test at 360px and desktop widths, in English and Arabic.
