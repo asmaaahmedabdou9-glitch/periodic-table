@@ -30,4 +30,4 @@ for (const [index, item] of credits.assets.entries()) {
   assert.ok(typeof item.license_url === 'string' || item.license_url === null, `element ${atomicNumber} license URL should be a URL or null`);
 }
 
-console.log('PASS: 118 ordered element credits; unique symbols; bilingual names, captions, and alt text; creator/license metadata; all referenced local artwork files exist.');
+console.log('PASS: credit scope covers all 118 elements; ordered records, unique symbols, bilingual names/captions/alt text, creator/license metadata, and local artwork files verified.');
