@@ -841,7 +841,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Gallium.jpg",
+        "caption": {
+          "en": "Ultrapure gallium transitioning between liquid and solid states.",
+          "ar": "غاليوم فائق النقاء في مرحلة التحول بين الحالة السائلة والصلبة."
+        },
+        "alt": {
+          "en": "Ultrapure gallium transitioning between liquid and solid states.",
+          "ar": "غاليوم فائق النقاء في مرحلة التحول بين الحالة السائلة والصلبة."
+        },
+        "creator": "Jurii",
+        "source": "https://commons.wikimedia.org/wiki/File:Gallium.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 32,
