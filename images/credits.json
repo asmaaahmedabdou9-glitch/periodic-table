@@ -879,23 +879,7 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
-      "photograph": {
-        "file": "Germanium element.jpg",
-        "caption": {
-          "en": "A sample of germanium element.",
-          "ar": "عينة من عنصر الجرمانيوم."
-        },
-        "alt": {
-          "en": "A sample of germanium element.",
-          "ar": "عينة من عنصر الجرمانيوم."
-        },
-        "creator": "W. Oelen",
-        "source": "https://commons.wikimedia.org/wiki/File:Germanium_element.jpg",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
-      }
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
     },
     {
       "atomic_number": 33,
