@@ -186,6 +186,33 @@ try {
     await page.waitForURL(/#table$/);
   }
 
+
+  // Accessibility smoke checks: every element tile has a localized accessible name,
+  // key controls are named, and the dynamic views retain their landmark/label semantics.
+  const tableAccessibility = await page.locator('.grid .tile').evaluateAll(tiles => ({
+    count: tiles.length,
+    named: tiles.every(tile => Boolean(tile.getAttribute('aria-label')?.trim())),
+    names: tiles.map(tile => tile.getAttribute('aria-label'))
+  }));
+  assert.equal(tableAccessibility.count, 118, 'accessibility checks should cover all 118 element tiles');
+  assert.ok(tableAccessibility.named, 'every element tile should expose an accessible name');
+  assert.ok(tableAccessibility.names.some(name => name.includes('Hydrogen')), 'English tile names should include element names');
+  assert.equal(await page.locator('main#m').count(), 1, 'the page should expose a main landmark');
+  for (const selector of ['#home', '#ab', '#qz', '#cmp', '#pr', '#th', '#lg']) {
+    const control = page.locator(selector);
+    const accessibleName = await control.evaluate(el => (el.getAttribute('aria-label') || el.textContent || '').trim());
+    assert.ok(accessibleName, `header control ${selector} should have an accessible name`);
+  }
+  assert.ok(await page.locator('#q').getAttribute('aria-label'), 'search field should have an accessible name');
+  assert.ok(await page.locator('label[for="tp"]').count(), 'temperature slider should have an associated label');
+
+  // Keyboard users can focus a named header control; visible focus styling is present in CSS.
+  await page.evaluate(() => document.activeElement?.blur());
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'home', 'header control should be reachable by keyboard tabbing');
+  const focusStyle = await page.locator('#home').evaluate(el => getComputedStyle(el).outlineStyle);
+  assert.notEqual(focusStyle, 'none', 'focused header control should retain a visible outline');
+
   // Reduced-motion preference is honored.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const transitionDuration = await page.locator('#lg').evaluate(el => getComputedStyle(el).transitionDuration);
