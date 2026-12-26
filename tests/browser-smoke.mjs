@@ -85,6 +85,22 @@ try {
     assert.equal(semantics.panelCount, 1, `${language} should expose one tabpanel`);
   };
   await checkTabAccessibility('English');
+  const checkTabKeyboard = async language => {
+    const overview = page.locator('[role="tab"][data-i="0"]');
+    const images = page.locator('[role="tab"][data-i="1"]');
+    assert.equal(await overview.evaluate(el => el.tagName), 'BUTTON', `${language} tabs should use native buttons for keyboard activation`);
+    assert.equal(await overview.getAttribute('tabindex'), null, `${language} Overview tab should remain in the native tab order`);
+    await images.focus();
+    assert.equal(await page.evaluate(() => document.activeElement?.dataset.i), '1', `${language} Images tab should receive programmatic focus`);
+    const outline = await images.evaluate(el => getComputedStyle(el).outlineStyle);
+    assert.notEqual(outline, 'none', `${language} focused tab should show a visible focus outline`);
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('[role="tab"][aria-selected="true"]').getAttribute('data-i'), '1', `${language} Enter should activate the focused tab`);
+    assert.equal(await page.evaluate(() => document.activeElement?.dataset.i), '1', `${language} activation should retain focus on the active tab`);
+    await overview.click();
+    assert.equal(await page.locator('[role="tab"][aria-selected="true"]').getAttribute('data-i'), '0', `${language} should restore Overview as selected after the keyboard check`);
+  };
+  await checkTabKeyboard('English');
   const tabLayout = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
     scrollWidth: el.scrollWidth,
@@ -102,6 +118,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
   assert.equal(await page.locator('#ttl').textContent(), 'متحف العناصر');
   await checkTabAccessibility('Arabic');
+  await checkTabKeyboard('Arabic');
   const arabicTabs = await page.locator('[role="tablist"]').evaluate(el => ({
     clientWidth: el.clientWidth,
     scrollWidth: el.scrollWidth,
