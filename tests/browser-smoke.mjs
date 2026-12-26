@@ -287,6 +287,8 @@ try {
   await page.setViewportSize({ width: 360, height: 800 });
   const search = page.locator('#q');
   await search.fill('Oxygen');
+  assert.equal(await page.locator('#search-status').getAttribute('aria-live'), 'polite', 'search results should be announced politely');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '1 results', 'English search should announce its result count');
   const englishMatches = await page.locator('.grid .tile:not(.dim)').count();
   assert.equal(englishMatches, 1, 'English name search should isolate Oxygen');
   assert.equal(await page.locator('.grid [data-z="8"]').evaluate(el => el.classList.contains('dim')), false, 'Oxygen tile should remain visible in English search');
@@ -306,6 +308,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
   const arabicSearch = page.locator('#q');
   await arabicSearch.fill('هيدروجين');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '1 نتيجة', 'Arabic search should announce its result count');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'Arabic name search should isolate Hydrogen');
   assert.equal(await page.locator('.grid [data-z="1"]').evaluate(el => el.classList.contains('dim')), false, 'Hydrogen tile should remain active in Arabic search');
   await arabicSearch.focus();
