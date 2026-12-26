@@ -28,12 +28,34 @@ try {
   await page.locator('#lg').click();
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
 
-  // Hash navigation and detail tabs.
+  // Hash navigation and scrollable, non-squashed phone tabs.
   await page.locator('.grid [data-z="1"]').click();
   await page.waitForURL(/#el-h$/);
-  assert.ok(await page.locator('[role="tablist"] [role="tab"]').count() === 10);
+  await page.waitForSelector('.tabs button[role="tab"]');
+  const tabs = page.locator('.tabs button[role="tab"]');
+  assert.equal(await tabs.count(), 10, 'element detail should expose all ten tabs');
+  const strip = page.locator('.tabs');
+  const stripMetrics = await strip.evaluate(el => ({ clientWidth: el.clientWidth, scrollWidth: el.scrollWidth }));
+  assert.ok(stripMetrics.scrollWidth > stripMetrics.clientWidth, 'phone tab strip should scroll instead of squashing labels');
   await page.locator('[data-i="2"]').click();
   assert.ok(await page.locator('.stage').count() > 0, 'atom tab should show the simplified atom model');
+  await page.locator('[data-i="9"]').click();
+  const lastTabVisibleEn = await strip.evaluate(el => { const a=el.querySelector('[aria-selected="true"]').getBoundingClientRect(); const r=el.getBoundingClientRect(); return a.left>=r.left && a.right<=r.right; });
+  assert.ok(lastTabVisibleEn, 'selected last English tab should be visible');
+  // Repeat in Arabic RTL at a narrower phone viewport.
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
+  await page.setViewportSize({ width: 360, height: 800 });
+  const stripMetricsAr = await strip.evaluate(el => ({ clientWidth: el.clientWidth, scrollWidth: el.scrollWidth }));
+  assert.ok(stripMetricsAr.scrollWidth > stripMetricsAr.clientWidth, 'Arabic phone tabs should remain scrollable');
+  await page.locator('[data-i="0"]').click();
+  await page.locator('[data-i="9"]').click();
+  const lastTabVisibleAr = await strip.evaluate(el => { const a=el.querySelector('[aria-selected="true"]').getBoundingClientRect(); const r=el.getBoundingClientRect(); return a.left>=r.left && a.right<=r.right; });
+  assert.ok(lastTabVisibleAr, 'selected last Arabic tab should be visible');
+  assert.ok(document.documentElement.scrollWidth <= 360, 'Arabic phone page should not overflow horizontally');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  await page.setViewportSize({ width: 390, height: 844 });
 
   // Atom builder controls update mass-number arithmetic.
   await page.locator('#ab').click();
@@ -47,6 +69,11 @@ try {
   await page.locator('#ft').click();
   const tileWidth = await page.locator('.grid').evaluate(el => parseFloat(getComputedStyle(el).getPropertyValue('--t')));
   assert.ok(tileWidth > 0 && tileWidth < 70, 'fit mode should produce a usable constrained tile width');
+  assert.ok(document.documentElement.scrollHeight <= 800, 'fit table should fit the 1280x800 viewport');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
+  assert.ok(document.documentElement.scrollHeight <= 800, 'Arabic fit table should fit the 1280x800 viewport');
+  await page.locator('#lg').click();
 
   // Reduced-motion preference is honored by the existing CSS rule.
   await page.emulateMedia({ reducedMotion: 'reduce' });
