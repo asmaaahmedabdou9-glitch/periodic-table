@@ -1,0 +1,445 @@
+{
+  "description": "Credits for first 20 element gallery illustrations. Assets are abstract generated artwork, not photos or depictions of material samples.",
+  "assets": [
+    {
+      "atomic_number": 1,
+      "symbol": "H",
+      "name": {
+        "en": "Hydrogen",
+        "ar": "هيدروجين"
+      },
+      "asset": "assets/element-art/01-h.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Hydrogen (H).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر هيدروجين (H)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Hydrogen, symbol H.",
+        "ar": "رسم هندسي غير واقعي لعنصر هيدروجين، رمزه H."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 2,
+      "symbol": "He",
+      "name": {
+        "en": "Helium",
+        "ar": "هيليوم"
+      },
+      "asset": "assets/element-art/02-he.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Helium (He).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر هيليوم (He)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Helium, symbol He.",
+        "ar": "رسم هندسي غير واقعي لعنصر هيليوم، رمزه He."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 3,
+      "symbol": "Li",
+      "name": {
+        "en": "Lithium",
+        "ar": "ليثيوم"
+      },
+      "asset": "assets/element-art/03-li.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Lithium (Li).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر ليثيوم (Li)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Lithium, symbol Li.",
+        "ar": "رسم هندسي غير واقعي لعنصر ليثيوم، رمزه Li."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 4,
+      "symbol": "Be",
+      "name": {
+        "en": "Beryllium",
+        "ar": "بيريليوم"
+      },
+      "asset": "assets/element-art/04-be.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Beryllium (Be).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بيريليوم (Be)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Beryllium, symbol Be.",
+        "ar": "رسم هندسي غير واقعي لعنصر بيريليوم، رمزه Be."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 5,
+      "symbol": "B",
+      "name": {
+        "en": "Boron",
+        "ar": "بورون"
+      },
+      "asset": "assets/element-art/05-b.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Boron (B).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بورون (B)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Boron, symbol B.",
+        "ar": "رسم هندسي غير واقعي لعنصر بورون، رمزه B."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 6,
+      "symbol": "C",
+      "name": {
+        "en": "Carbon",
+        "ar": "كربون"
+      },
+      "asset": "assets/element-art/06-c.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Carbon (C).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كربون (C)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Carbon, symbol C.",
+        "ar": "رسم هندسي غير واقعي لعنصر كربون، رمزه C."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 7,
+      "symbol": "N",
+      "name": {
+        "en": "Nitrogen",
+        "ar": "نيتروجين"
+      },
+      "asset": "assets/element-art/07-n.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Nitrogen (N).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر نيتروجين (N)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Nitrogen, symbol N.",
+        "ar": "رسم هندسي غير واقعي لعنصر نيتروجين، رمزه N."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 8,
+      "symbol": "O",
+      "name": {
+        "en": "Oxygen",
+        "ar": "أكسجين"
+      },
+      "asset": "assets/element-art/08-o.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Oxygen (O).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر أكسجين (O)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Oxygen, symbol O.",
+        "ar": "رسم هندسي غير واقعي لعنصر أكسجين، رمزه O."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 9,
+      "symbol": "F",
+      "name": {
+        "en": "Fluorine",
+        "ar": "فلور"
+      },
+      "asset": "assets/element-art/09-f.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Fluorine (F).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر فلور (F)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Fluorine, symbol F.",
+        "ar": "رسم هندسي غير واقعي لعنصر فلور، رمزه F."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 10,
+      "symbol": "Ne",
+      "name": {
+        "en": "Neon",
+        "ar": "نيون"
+      },
+      "asset": "assets/element-art/10-ne.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Neon (Ne).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر نيون (Ne)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Neon, symbol Ne.",
+        "ar": "رسم هندسي غير واقعي لعنصر نيون، رمزه Ne."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 11,
+      "symbol": "Na",
+      "name": {
+        "en": "Sodium",
+        "ar": "صوديوم"
+      },
+      "asset": "assets/element-art/11-na.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Sodium (Na).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر صوديوم (Na)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Sodium, symbol Na.",
+        "ar": "رسم هندسي غير واقعي لعنصر صوديوم، رمزه Na."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 12,
+      "symbol": "Mg",
+      "name": {
+        "en": "Magnesium",
+        "ar": "مغنيسيوم"
+      },
+      "asset": "assets/element-art/12-mg.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Magnesium (Mg).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر مغنيسيوم (Mg)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Magnesium, symbol Mg.",
+        "ar": "رسم هندسي غير واقعي لعنصر مغنيسيوم، رمزه Mg."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 13,
+      "symbol": "Al",
+      "name": {
+        "en": "Aluminium",
+        "ar": "ألومنيوم"
+      },
+      "asset": "assets/element-art/13-al.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Aluminium (Al).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر ألومنيوم (Al)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Aluminium, symbol Al.",
+        "ar": "رسم هندسي غير واقعي لعنصر ألومنيوم، رمزه Al."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 14,
+      "symbol": "Si",
+      "name": {
+        "en": "Silicon",
+        "ar": "سيليكون"
+      },
+      "asset": "assets/element-art/14-si.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Silicon (Si).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر سيليكون (Si)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Silicon, symbol Si.",
+        "ar": "رسم هندسي غير واقعي لعنصر سيليكون، رمزه Si."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 15,
+      "symbol": "P",
+      "name": {
+        "en": "Phosphorus",
+        "ar": "فوسفور"
+      },
+      "asset": "assets/element-art/15-p.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Phosphorus (P).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر فوسفور (P)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Phosphorus, symbol P.",
+        "ar": "رسم هندسي غير واقعي لعنصر فوسفور، رمزه P."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 16,
+      "symbol": "S",
+      "name": {
+        "en": "Sulfur",
+        "ar": "كبريت"
+      },
+      "asset": "assets/element-art/16-s.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Sulfur (S).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كبريت (S)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Sulfur, symbol S.",
+        "ar": "رسم هندسي غير واقعي لعنصر كبريت، رمزه S."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 17,
+      "symbol": "Cl",
+      "name": {
+        "en": "Chlorine",
+        "ar": "كلور"
+      },
+      "asset": "assets/element-art/17-cl.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Chlorine (Cl).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كلور (Cl)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Chlorine, symbol Cl.",
+        "ar": "رسم هندسي غير واقعي لعنصر كلور، رمزه Cl."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 18,
+      "symbol": "Ar",
+      "name": {
+        "en": "Argon",
+        "ar": "أرغون"
+      },
+      "asset": "assets/element-art/18-ar.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Argon (Ar).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر أرغون (Ar)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Argon, symbol Ar.",
+        "ar": "رسم هندسي غير واقعي لعنصر أرغون، رمزه Ar."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 19,
+      "symbol": "K",
+      "name": {
+        "en": "Potassium",
+        "ar": "بوتاسيوم"
+      },
+      "asset": "assets/element-art/19-k.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Potassium (K).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بوتاسيوم (K)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Potassium, symbol K.",
+        "ar": "رسم هندسي غير واقعي لعنصر بوتاسيوم، رمزه K."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    },
+    {
+      "atomic_number": 20,
+      "symbol": "Ca",
+      "name": {
+        "en": "Calcium",
+        "ar": "كالسيوم"
+      },
+      "asset": "assets/element-art/20-ca.svg",
+      "caption": {
+        "en": "Abstract educational illustration for Calcium (Ca).",
+        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كالسيوم (Ca)."
+      },
+      "alt": {
+        "en": "Non-realistic geometric artwork for Calcium, symbol Ca.",
+        "ar": "رسم هندسي غير واقعي لعنصر كالسيوم، رمزه Ca."
+      },
+      "creator": "Project illustration generated for this repository",
+      "source": null,
+      "license": "Original generated artwork; no external source",
+      "license_url": null,
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+    }
+  ]
+}
