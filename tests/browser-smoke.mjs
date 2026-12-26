@@ -31,13 +31,13 @@ try {
   const checkBannerContainment = async (language, phone) => {
     const metrics = await page.locator('.element-banner').evaluate(el => {
       const rect = node => { const r=node.getBoundingClientRect(); return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height}; };
-      return {banner:rect(el), card:rect(el.closest('.card')), title:rect(el.querySelector('.element-title h2')), symbol:rect(el.querySelector('.hero')), name:rect(el.querySelector('.element-name')), figure:rect(el.querySelector('figure')), image:rect(el.querySelector('img'))};
+      return {banner:rect(el), card:rect(el.closest('.card')), title:rect(el.querySelector('.element-title h2')), symbol:rect(el.querySelector('.hero')), name:rect(el.querySelector('.element-name')), figure:rect(el.querySelector('figure')), image:rect(el.querySelector('img')), viewportWidth:innerWidth};
     });
     for (const part of ['banner','title','symbol','name','figure','image']) {
       assert.ok(metrics[part].left >= metrics.banner.left - 1 && metrics[part].right <= metrics.banner.right + 1, `${language} ${phone?'phone':'laptop'} banner ${part} should stay within banner horizontally`);
       assert.ok(metrics[part].left >= metrics.card.left - 1 && metrics[part].right <= metrics.card.right + 1, `${language} ${phone?'phone':'laptop'} banner ${part} should stay within card horizontally`);
     }
-    assert.ok(metrics.banner.left >= 0 && metrics.banner.right <= innerWidth, `${language} banner card should stay within viewport width`);
+    assert.ok(metrics.banner.left >= 0 && metrics.banner.right <= metrics.viewportWidth, `${language} banner card should stay within viewport width`);
     if (phone) {
       assert.ok(metrics.symbol.top < metrics.name.top && metrics.name.bottom <= metrics.figure.top + 2, `${language} phone banner should stack symbol, name, and image vertically`);
       assert.ok(metrics.figure.top >= metrics.title.bottom - 1, `${language} phone image should be below the title`);
