@@ -1,5 +1,5 @@
 {
-  "description": "Credits for first 20 element gallery illustrations. Assets are abstract generated artwork, not photos or depictions of material samples.",
+  "description": "Credits and bilingual text alternatives for the first 20 element gallery illustrations. These are project-generated abstract educational artworks, not photographs or depictions of physical samples.",
   "assets": [
     {
       "atomic_number": 1,
@@ -10,18 +10,18 @@
       },
       "asset": "assets/element-art/01-h.svg",
       "caption": {
-        "en": "Abstract educational illustration for Hydrogen (H).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر هيدروجين (H)."
+        "en": "Original abstract educational artwork representing Hydrogen (H), atomic number 1.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل هيدروجين (H)، العدد الذري 1."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Hydrogen, symbol H.",
-        "ar": "رسم هندسي غير واقعي لعنصر هيدروجين، رمزه H."
+        "en": "Abstract artwork representing Hydrogen (H), atomic number 1.",
+        "ar": "رسم تجريدي يمثّل هيدروجين (H)، العدد الذري 1."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 2,
@@ -32,18 +32,18 @@
       },
       "asset": "assets/element-art/02-he.svg",
       "caption": {
-        "en": "Abstract educational illustration for Helium (He).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر هيليوم (He)."
+        "en": "Original abstract educational artwork representing Helium (He), atomic number 2.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل هيليوم (He)، العدد الذري 2."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Helium, symbol He.",
-        "ar": "رسم هندسي غير واقعي لعنصر هيليوم، رمزه He."
+        "en": "Abstract artwork representing Helium (He), atomic number 2.",
+        "ar": "رسم تجريدي يمثّل هيليوم (He)، العدد الذري 2."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 3,
@@ -54,18 +54,18 @@
       },
       "asset": "assets/element-art/03-li.svg",
       "caption": {
-        "en": "Abstract educational illustration for Lithium (Li).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر ليثيوم (Li)."
+        "en": "Original abstract educational artwork representing Lithium (Li), atomic number 3.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل ليثيوم (Li)، العدد الذري 3."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Lithium, symbol Li.",
-        "ar": "رسم هندسي غير واقعي لعنصر ليثيوم، رمزه Li."
+        "en": "Abstract artwork representing Lithium (Li), atomic number 3.",
+        "ar": "رسم تجريدي يمثّل ليثيوم (Li)، العدد الذري 3."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 4,
@@ -76,18 +76,18 @@
       },
       "asset": "assets/element-art/04-be.svg",
       "caption": {
-        "en": "Abstract educational illustration for Beryllium (Be).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بيريليوم (Be)."
+        "en": "Original abstract educational artwork representing Beryllium (Be), atomic number 4.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل بيريليوم (Be)، العدد الذري 4."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Beryllium, symbol Be.",
-        "ar": "رسم هندسي غير واقعي لعنصر بيريليوم، رمزه Be."
+        "en": "Abstract artwork representing Beryllium (Be), atomic number 4.",
+        "ar": "رسم تجريدي يمثّل بيريليوم (Be)، العدد الذري 4."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 5,
@@ -98,18 +98,18 @@
       },
       "asset": "assets/element-art/05-b.svg",
       "caption": {
-        "en": "Abstract educational illustration for Boron (B).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بورون (B)."
+        "en": "Original abstract educational artwork representing Boron (B), atomic number 5.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل بورون (B)، العدد الذري 5."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Boron, symbol B.",
-        "ar": "رسم هندسي غير واقعي لعنصر بورون، رمزه B."
+        "en": "Abstract artwork representing Boron (B), atomic number 5.",
+        "ar": "رسم تجريدي يمثّل بورون (B)، العدد الذري 5."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 6,
@@ -120,18 +120,18 @@
       },
       "asset": "assets/element-art/06-c.svg",
       "caption": {
-        "en": "Abstract educational illustration for Carbon (C).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كربون (C)."
+        "en": "Original abstract educational artwork representing Carbon (C), atomic number 6.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل كربون (C)، العدد الذري 6."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Carbon, symbol C.",
-        "ar": "رسم هندسي غير واقعي لعنصر كربون، رمزه C."
+        "en": "Abstract artwork representing Carbon (C), atomic number 6.",
+        "ar": "رسم تجريدي يمثّل كربون (C)، العدد الذري 6."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 7,
@@ -142,18 +142,18 @@
       },
       "asset": "assets/element-art/07-n.svg",
       "caption": {
-        "en": "Abstract educational illustration for Nitrogen (N).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر نيتروجين (N)."
+        "en": "Original abstract educational artwork representing Nitrogen (N), atomic number 7.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل نيتروجين (N)، العدد الذري 7."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Nitrogen, symbol N.",
-        "ar": "رسم هندسي غير واقعي لعنصر نيتروجين، رمزه N."
+        "en": "Abstract artwork representing Nitrogen (N), atomic number 7.",
+        "ar": "رسم تجريدي يمثّل نيتروجين (N)، العدد الذري 7."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 8,
@@ -164,18 +164,18 @@
       },
       "asset": "assets/element-art/08-o.svg",
       "caption": {
-        "en": "Abstract educational illustration for Oxygen (O).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر أكسجين (O)."
+        "en": "Original abstract educational artwork representing Oxygen (O), atomic number 8.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل أكسجين (O)، العدد الذري 8."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Oxygen, symbol O.",
-        "ar": "رسم هندسي غير واقعي لعنصر أكسجين، رمزه O."
+        "en": "Abstract artwork representing Oxygen (O), atomic number 8.",
+        "ar": "رسم تجريدي يمثّل أكسجين (O)، العدد الذري 8."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 9,
@@ -186,18 +186,18 @@
       },
       "asset": "assets/element-art/09-f.svg",
       "caption": {
-        "en": "Abstract educational illustration for Fluorine (F).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر فلور (F)."
+        "en": "Original abstract educational artwork representing Fluorine (F), atomic number 9.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل فلور (F)، العدد الذري 9."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Fluorine, symbol F.",
-        "ar": "رسم هندسي غير واقعي لعنصر فلور، رمزه F."
+        "en": "Abstract artwork representing Fluorine (F), atomic number 9.",
+        "ar": "رسم تجريدي يمثّل فلور (F)، العدد الذري 9."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 10,
@@ -208,18 +208,18 @@
       },
       "asset": "assets/element-art/10-ne.svg",
       "caption": {
-        "en": "Abstract educational illustration for Neon (Ne).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر نيون (Ne)."
+        "en": "Original abstract educational artwork representing Neon (Ne), atomic number 10.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل نيون (Ne)، العدد الذري 10."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Neon, symbol Ne.",
-        "ar": "رسم هندسي غير واقعي لعنصر نيون، رمزه Ne."
+        "en": "Abstract artwork representing Neon (Ne), atomic number 10.",
+        "ar": "رسم تجريدي يمثّل نيون (Ne)، العدد الذري 10."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 11,
@@ -230,18 +230,18 @@
       },
       "asset": "assets/element-art/11-na.svg",
       "caption": {
-        "en": "Abstract educational illustration for Sodium (Na).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر صوديوم (Na)."
+        "en": "Original abstract educational artwork representing Sodium (Na), atomic number 11.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل صوديوم (Na)، العدد الذري 11."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Sodium, symbol Na.",
-        "ar": "رسم هندسي غير واقعي لعنصر صوديوم، رمزه Na."
+        "en": "Abstract artwork representing Sodium (Na), atomic number 11.",
+        "ar": "رسم تجريدي يمثّل صوديوم (Na)، العدد الذري 11."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 12,
@@ -252,18 +252,18 @@
       },
       "asset": "assets/element-art/12-mg.svg",
       "caption": {
-        "en": "Abstract educational illustration for Magnesium (Mg).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر مغنيسيوم (Mg)."
+        "en": "Original abstract educational artwork representing Magnesium (Mg), atomic number 12.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل مغنيسيوم (Mg)، العدد الذري 12."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Magnesium, symbol Mg.",
-        "ar": "رسم هندسي غير واقعي لعنصر مغنيسيوم، رمزه Mg."
+        "en": "Abstract artwork representing Magnesium (Mg), atomic number 12.",
+        "ar": "رسم تجريدي يمثّل مغنيسيوم (Mg)، العدد الذري 12."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 13,
@@ -274,18 +274,18 @@
       },
       "asset": "assets/element-art/13-al.svg",
       "caption": {
-        "en": "Abstract educational illustration for Aluminium (Al).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر ألومنيوم (Al)."
+        "en": "Original abstract educational artwork representing Aluminium (Al), atomic number 13.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل ألومنيوم (Al)، العدد الذري 13."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Aluminium, symbol Al.",
-        "ar": "رسم هندسي غير واقعي لعنصر ألومنيوم، رمزه Al."
+        "en": "Abstract artwork representing Aluminium (Al), atomic number 13.",
+        "ar": "رسم تجريدي يمثّل ألومنيوم (Al)، العدد الذري 13."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 14,
@@ -296,18 +296,18 @@
       },
       "asset": "assets/element-art/14-si.svg",
       "caption": {
-        "en": "Abstract educational illustration for Silicon (Si).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر سيليكون (Si)."
+        "en": "Original abstract educational artwork representing Silicon (Si), atomic number 14.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل سيليكون (Si)، العدد الذري 14."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Silicon, symbol Si.",
-        "ar": "رسم هندسي غير واقعي لعنصر سيليكون، رمزه Si."
+        "en": "Abstract artwork representing Silicon (Si), atomic number 14.",
+        "ar": "رسم تجريدي يمثّل سيليكون (Si)، العدد الذري 14."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 15,
@@ -318,18 +318,18 @@
       },
       "asset": "assets/element-art/15-p.svg",
       "caption": {
-        "en": "Abstract educational illustration for Phosphorus (P).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر فوسفور (P)."
+        "en": "Original abstract educational artwork representing Phosphorus (P), atomic number 15.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل فوسفور (P)، العدد الذري 15."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Phosphorus, symbol P.",
-        "ar": "رسم هندسي غير واقعي لعنصر فوسفور، رمزه P."
+        "en": "Abstract artwork representing Phosphorus (P), atomic number 15.",
+        "ar": "رسم تجريدي يمثّل فوسفور (P)، العدد الذري 15."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 16,
@@ -340,18 +340,18 @@
       },
       "asset": "assets/element-art/16-s.svg",
       "caption": {
-        "en": "Abstract educational illustration for Sulfur (S).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كبريت (S)."
+        "en": "Original abstract educational artwork representing Sulfur (S), atomic number 16.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل كبريت (S)، العدد الذري 16."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Sulfur, symbol S.",
-        "ar": "رسم هندسي غير واقعي لعنصر كبريت، رمزه S."
+        "en": "Abstract artwork representing Sulfur (S), atomic number 16.",
+        "ar": "رسم تجريدي يمثّل كبريت (S)، العدد الذري 16."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 17,
@@ -362,18 +362,18 @@
       },
       "asset": "assets/element-art/17-cl.svg",
       "caption": {
-        "en": "Abstract educational illustration for Chlorine (Cl).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كلور (Cl)."
+        "en": "Original abstract educational artwork representing Chlorine (Cl), atomic number 17.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل كلور (Cl)، العدد الذري 17."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Chlorine, symbol Cl.",
-        "ar": "رسم هندسي غير واقعي لعنصر كلور، رمزه Cl."
+        "en": "Abstract artwork representing Chlorine (Cl), atomic number 17.",
+        "ar": "رسم تجريدي يمثّل كلور (Cl)، العدد الذري 17."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 18,
@@ -384,18 +384,18 @@
       },
       "asset": "assets/element-art/18-ar.svg",
       "caption": {
-        "en": "Abstract educational illustration for Argon (Ar).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر أرغون (Ar)."
+        "en": "Original abstract educational artwork representing Argon (Ar), atomic number 18.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل أرغون (Ar)، العدد الذري 18."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Argon, symbol Ar.",
-        "ar": "رسم هندسي غير واقعي لعنصر أرغون، رمزه Ar."
+        "en": "Abstract artwork representing Argon (Ar), atomic number 18.",
+        "ar": "رسم تجريدي يمثّل أرغون (Ar)، العدد الذري 18."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 19,
@@ -406,18 +406,18 @@
       },
       "asset": "assets/element-art/19-k.svg",
       "caption": {
-        "en": "Abstract educational illustration for Potassium (K).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر بوتاسيوم (K)."
+        "en": "Original abstract educational artwork representing Potassium (K), atomic number 19.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل بوتاسيوم (K)، العدد الذري 19."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Potassium, symbol K.",
-        "ar": "رسم هندسي غير واقعي لعنصر بوتاسيوم، رمزه K."
+        "en": "Abstract artwork representing Potassium (K), atomic number 19.",
+        "ar": "رسم تجريدي يمثّل بوتاسيوم (K)، العدد الذري 19."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 20,
@@ -428,18 +428,18 @@
       },
       "asset": "assets/element-art/20-ca.svg",
       "caption": {
-        "en": "Abstract educational illustration for Calcium (Ca).",
-        "ar": "رسم توضيحي تعليمي تجريدي لعنصر كالسيوم (Ca)."
+        "en": "Original abstract educational artwork representing Calcium (Ca), atomic number 20.",
+        "ar": "رسم تعليمي تجريدي أصلي يمثّل كالسيوم (Ca)، العدد الذري 20."
       },
       "alt": {
-        "en": "Non-realistic geometric artwork for Calcium, symbol Ca.",
-        "ar": "رسم هندسي غير واقعي لعنصر كالسيوم، رمزه Ca."
+        "en": "Abstract artwork representing Calcium (Ca), atomic number 20.",
+        "ar": "رسم تجريدي يمثّل كالسيوم (Ca)، العدد الذري 20."
       },
-      "creator": "Project illustration generated for this repository",
+      "creator": "Project-generated artwork for this repository",
       "source": null,
-      "license": "Original generated artwork; no external source",
+      "license": "Project-generated artwork; no third-party license asserted",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract educational representation only; not a photograph or depiction of a physical elemental sample."
     },
     {
       "atomic_number": 21,
