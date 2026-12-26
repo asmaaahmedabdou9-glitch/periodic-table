@@ -281,6 +281,42 @@ try {
   }
 
 
+  // Search keyboard smoke checks: localized filtering, symbol/number matching, and Enter navigation.
+  await page.locator('#home').click();
+  await page.waitForURL(/#table$/);
+  await page.setViewportSize({ width: 360, height: 800 });
+  const search = page.locator('#q');
+  await search.fill('Oxygen');
+  const englishMatches = await page.locator('.grid .tile:not(.dim)').count();
+  assert.equal(englishMatches, 1, 'English name search should isolate Oxygen');
+  assert.equal(await page.locator('.grid [data-z="8"]').evaluate(el => el.classList.contains('dim')), false, 'Oxygen tile should remain visible in English search');
+  await search.fill('O');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'symbol search should isolate Oxygen');
+  await search.fill('8');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'atomic-number search should isolate Oxygen');
+  await search.fill('O');
+  await search.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForURL(/#el-o$/);
+  assert.equal(await page.locator('.element-banner .hero').innerText(), 'O', 'Enter on symbol search should navigate to Oxygen');
+
+  await page.locator('#home').click();
+  await page.waitForURL(/#table$/);
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
+  const arabicSearch = page.locator('#q');
+  await arabicSearch.fill('هيدروجين');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'Arabic name search should isolate Hydrogen');
+  assert.equal(await page.locator('.grid [data-z="1"]').evaluate(el => el.classList.contains('dim')), false, 'Hydrogen tile should remain active in Arabic search');
+  await arabicSearch.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForURL(/#el-h$/);
+  assert.equal(await page.locator('.element-banner .hero').innerText(), 'H', 'Arabic name search Enter should navigate to Hydrogen');
+  await page.locator('#lg').click();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  await page.locator('#home').click();
+  await page.waitForURL(/#table$/);
+
   // Accessibility smoke checks: every element tile has a localized accessible name,
   // key controls are named, and the dynamic views retain their landmark/label semantics.
   const tableAccessibility = await page.locator('.grid .tile').evaluateAll(tiles => ({
