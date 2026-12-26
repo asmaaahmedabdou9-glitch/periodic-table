@@ -71,7 +71,7 @@ try {
   const laptop = await page.locator('.grid').evaluate(el => {
     const r = el.getBoundingClientRect();
     return {
-      tileWidth: parseFloat(getComputedStyle(el).getPropertyValue('--t')),
+      tileWidth: parseFloat(getComputedStyle(el).gridTemplateColumns.split(' ')[0]),
       left: r.left, right: r.right, top: r.top, bottom: r.bottom,
       scrollClient: el.parentElement.clientWidth,
       scrollWidth: el.parentElement.scrollWidth
