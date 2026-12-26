@@ -461,7 +461,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Scandium crystal.jpg",
+        "caption": {
+          "en": "Scandium crystals prepared by electrolysis.",
+          "ar": "بلورات سكانديوم محضّرة بالتحليل الكهربائي."
+        },
+        "alt": {
+          "en": "Scandium crystals prepared by electrolysis.",
+          "ar": "بلورات سكانديوم محضّرة بالتحليل الكهربائي."
+        },
+        "creator": "范皓程",
+        "source": "https://commons.wikimedia.org/wiki/File:Scandium_crystal.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 22,
@@ -483,7 +499,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Titanium metal.jpg",
+        "caption": {
+          "en": "A sample of titanium metal, shown with a penny for scale.",
+          "ar": "عينة من فلز التيتانيوم مع عملة لإظهار الحجم."
+        },
+        "alt": {
+          "en": "A sample of titanium metal, shown with a penny for scale.",
+          "ar": "عينة من فلز التيتانيوم مع عملة لإظهار الحجم."
+        },
+        "creator": "US government (USGS / Minerals in Your World project)",
+        "source": "https://commons.wikimedia.org/wiki/File:Titanium_metal.jpg",
+        "license": "Public domain (US federal government work)",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Titanium_metal.jpg",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 23,
@@ -505,7 +537,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Vanadium-pieces.jpg",
+        "caption": {
+          "en": "Pieces of pure vanadium with an oxide layer.",
+          "ar": "قطع من الفاناديوم النقي مع طبقة أكسيد."
+        },
+        "alt": {
+          "en": "Pieces of pure vanadium with an oxide layer.",
+          "ar": "قطع من الفاناديوم النقي مع طبقة أكسيد."
+        },
+        "creator": "Jurii",
+        "source": "https://commons.wikimedia.org/wiki/File:Vanadium-pieces.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 24,
@@ -527,7 +575,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Chromium.jpg",
+        "caption": {
+          "en": "A sample of pure chromium metal.",
+          "ar": "عينة من فلز الكروم النقي."
+        },
+        "alt": {
+          "en": "A sample of pure chromium metal.",
+          "ar": "عينة من فلز الكروم النقي."
+        },
+        "creator": "Jurii",
+        "source": "https://commons.wikimedia.org/wiki/File:Chromium.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 25,
@@ -549,7 +613,23 @@
       "source": null,
       "license": "Original generated artwork; no external source",
       "license_url": null,
-      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance."
+      "notes": "Abstract design only; does not depict a sample, preparation, handling, or real-world appearance.",
+      "photograph": {
+        "file": "Manganese element.jpg",
+        "caption": {
+          "en": "Two pieces of manganese metal.",
+          "ar": "قطعتان من فلز المنغنيز."
+        },
+        "alt": {
+          "en": "Two pieces of manganese metal.",
+          "ar": "قطعتان من فلز المنغنيز."
+        },
+        "creator": "W. Oelen",
+        "source": "https://commons.wikimedia.org/wiki/File:Manganese_element.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "delivery": "External Wikimedia Commons Special:FilePath URL with width=640; not bundled locally."
+      }
     },
     {
       "atomic_number": 26,
