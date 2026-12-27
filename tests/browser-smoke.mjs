@@ -286,6 +286,8 @@ try {
   await page.waitForURL(/#table$/);
   await page.setViewportSize({ width: 360, height: 800 });
   const search = page.locator('#q');
+  assert.equal(await search.getAttribute('type'), 'search', 'search control should use the native search input type');
+  assert.equal(await search.getAttribute('aria-label'), 'Search', 'English search input should have a localized accessible name');
   await search.fill('Oxygen');
   assert.equal(await page.locator('#search-status').getAttribute('aria-live'), 'polite', 'search results should be announced politely');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '1 results', 'English search should announce its result count');
