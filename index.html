@@ -218,3 +218,22 @@ $('#th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.datas
 $('#pr').onclick=()=>{const on=document.body.classList.toggle('present');try{on?document.documentElement.requestFullscreen().catch(()=>{}):document.fullscreenElement&&document.exitFullscreen()}catch(e){}};
 onhashchange=()=>{tab=0;document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(render):render();scrollTo(0,0)};render();
 </script></body></html>
+
+<style>
+/* Desktop layout repair: place the welcome panel on its own row and give the periodic grid room to breathe. */
+@media(min-width:761px){
+  .bar>.welcome{order:-1;flex:0 0 100%;width:100%;max-width:100%;}
+  .bar{align-items:center;}
+  .bar>input[type=search]{flex:1 1 280px;}
+  .bar>label#tl{flex:0 0 auto;}
+  .bar>input[type=range]{flex:1 1 220px;min-width:150px;}
+  .bar>#ft{flex:0 0 auto;}
+}
+@media(min-width:1100px) and (max-height:850px){
+  .grid,.fit .grid{--t:min(calc((100vw - 100px)/18),calc((100vh - 330px)/12.5));gap:2px;}
+  .grid{margin-inline:auto;}
+  .tile{min-width:0;min-height:0;padding:1px;}
+  .tile b{font-size:calc(var(--t)*.58);}
+  .tile small,.tile i{display:none;}
+}
+</style>
