@@ -143,9 +143,12 @@ try {
   await page.locator('[data-k="n"][data-d="1"]').click();
   assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 2'));
   // Atom-builder controls must support native keyboard activation and preserve focus.
+  const protonMinus = page.locator('[data-k="p"][data-d="-1"]');
   const protonPlus = page.locator('[data-k="p"][data-d="1"]');
-  await protonPlus.focus();
-  assert.notEqual(await protonPlus.evaluate(el => getComputedStyle(el).outlineStyle), 'none', 'atom-builder plus control should show keyboard focus');
+  await protonMinus.focus();
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.dataset.d), '1', 'Tab from proton minus should move keyboard focus to proton plus');
+  assert.notEqual(await protonPlus.evaluate(el => getComputedStyle(el).outlineStyle), 'none', 'keyboard-focused atom-builder plus control should show visible focus');
   await page.keyboard.press('Enter');
   assert.ok((await page.locator('.card').innerText()).includes('Mass number = protons + neutrons: 3'), 'Enter on proton plus should update the atom mass');
   assert.equal(await page.evaluate(() => document.activeElement?.dataset.k), 'p', 'atom-builder rerender should restore focus to the activated control');
