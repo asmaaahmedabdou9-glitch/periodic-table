@@ -300,6 +300,13 @@ try {
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'symbol search should isolate Oxygen');
   await search.fill('8');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'atomic-number search should isolate Oxygen');
+  await search.fill('18');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'atomic-number query 18 should match Argon exactly, not partial numbers');
+  assert.equal(await page.locator('.grid [data-z="18"]').evaluate(el => el.classList.contains('dim')), false, 'Argon should remain active for atomic-number query 18');
+  assert.equal(await page.locator('.grid [data-z="118"]').evaluate(el => el.classList.contains('dim')), true, 'Oganesson should not match atomic-number query 18');
+  await search.fill('118');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'atomic-number query 118 should isolate Oganesson');
+  assert.equal(await page.locator('.grid [data-z="118"]').evaluate(el => el.classList.contains('dim')), false, 'Oganesson should remain active for atomic-number query 118');
   await search.fill('no-such-element');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 0, 'an unmatched English query should show no active tiles');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '0 results', 'English empty search should announce zero results');
