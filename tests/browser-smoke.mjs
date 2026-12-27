@@ -90,10 +90,11 @@ try {
     const images = page.locator('[role="tab"][data-i="1"]');
     assert.equal(await overview.evaluate(el => el.tagName), 'BUTTON', `${language} tabs should use native buttons for keyboard activation`);
     assert.equal(await overview.getAttribute('tabindex'), null, `${language} Overview tab should remain in the native tab order`);
-    await images.focus();
-    assert.equal(await page.evaluate(() => document.activeElement?.dataset.i), '1', `${language} Images tab should receive programmatic focus`);
+    await overview.focus();
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(() => document.activeElement?.dataset.i), '1', `${language} Images tab should receive keyboard focus after Tab`);
     const outline = await images.evaluate(el => getComputedStyle(el).outlineStyle);
-    assert.notEqual(outline, 'none', `${language} focused tab should show a visible focus outline`);
+    assert.notEqual(outline, 'none', `${language} keyboard-focused tab should show a visible focus outline`);
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('[role="tab"][aria-selected="true"]').getAttribute('data-i'), '1', `${language} Enter should activate the focused tab`);
     assert.equal(await page.evaluate(() => document.activeElement?.dataset.i), '1', `${language} activation should retain focus on the active tab`);
