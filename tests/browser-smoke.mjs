@@ -296,6 +296,12 @@ try {
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'symbol search should isolate Oxygen');
   await search.fill('8');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'atomic-number search should isolate Oxygen');
+  await search.fill('no-such-element');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 0, 'an unmatched English query should show no active tiles');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '0 results', 'English empty search should announce zero results');
+  await search.fill('');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 118, 'clearing English search should restore all 118 tiles');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '118 results', 'clearing English search should announce all results');
   await search.fill('O');
   await search.focus();
   await page.keyboard.press('Enter');
@@ -309,6 +315,12 @@ try {
   const arabicSearch = page.locator('#q');
   await arabicSearch.fill('هيدروجين');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '1 نتيجة', 'Arabic search should announce its result count');
+  await arabicSearch.fill('عنصر-غير-موجود');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 0, 'an unmatched Arabic query should show no active tiles');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '0 نتيجة', 'Arabic empty search should announce zero results');
+  await arabicSearch.fill('');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 118, 'clearing Arabic search should restore all 118 tiles');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '118 نتيجة', 'clearing Arabic search should announce all results');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'Arabic name search should isolate Hydrogen');
   assert.equal(await page.locator('.grid [data-z="1"]').evaluate(el => el.classList.contains('dim')), false, 'Hydrogen tile should remain active in Arabic search');
   await arabicSearch.focus();
