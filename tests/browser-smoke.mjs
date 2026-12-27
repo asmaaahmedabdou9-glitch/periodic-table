@@ -292,6 +292,10 @@ try {
   const englishMatches = await page.locator('.grid .tile:not(.dim)').count();
   assert.equal(englishMatches, 1, 'English name search should isolate Oxygen');
   assert.equal(await page.locator('.grid [data-z="8"]').evaluate(el => el.classList.contains('dim')), false, 'Oxygen tile should remain visible in English search');
+  await search.fill('  oXYgEn  ');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '1 results', 'English search should trim surrounding whitespace and ignore letter case');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'case-insensitive trimmed English query should isolate Oxygen');
+  assert.equal(await page.locator('.grid [data-z="8"]').evaluate(el => el.classList.contains('dim')), false, 'Oxygen should remain active for a mixed-case query with surrounding spaces');
   await search.fill('O');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'symbol search should isolate Oxygen');
   await search.fill('8');
