@@ -336,6 +336,8 @@ try {
   await arabicSearch.fill('');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 118, 'clearing Arabic search should restore all 118 tiles');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '118 نتيجة', 'clearing Arabic search should announce all results');
+  await arabicSearch.fill('هيدروجين');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '1 نتيجة', 'Arabic Hydrogen query should announce one result after reset');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'Arabic name search should isolate Hydrogen');
   assert.equal(await page.locator('.grid [data-z="1"]').evaluate(el => el.classList.contains('dim')), false, 'Hydrogen tile should remain active in Arabic search');
   await arabicSearch.focus();
