@@ -167,7 +167,7 @@ try {
     await page.locator('[data-l="20"]').click(); // reset score and render a fresh question in the selected language
     const answer = page.locator('[data-z]').first();
     assert.equal(await answer.evaluate(el => el.tagName), 'BUTTON', `${language} quiz answers should use native buttons`);
-    await page.locator('[data-l="20"]').focus();
+    await page.locator('[data-l="118"]').focus();
     await page.keyboard.press('Tab');
     assert.equal(await page.evaluate(() => document.activeElement?.dataset.z), await answer.getAttribute('data-z'), `${language} answer should receive keyboard focus after Tab`);
     await page.keyboard.press('Enter');
