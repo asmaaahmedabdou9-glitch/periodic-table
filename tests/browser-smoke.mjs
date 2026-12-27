@@ -315,6 +315,10 @@ try {
   const arabicSearch = page.locator('#q');
   await arabicSearch.fill('هيدروجين');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '1 نتيجة', 'Arabic search should announce its result count');
+  await arabicSearch.fill('اكسجين');
+  assert.equal((await page.locator('#search-status').innerText()).trim(), '1 نتيجة', 'Arabic search should normalize plain alif against hamza-on-alif in element names');
+  assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 1, 'plain-alif Arabic query should isolate Oxygen');
+  assert.equal(await page.locator('.grid [data-z="8"]').evaluate(el => el.classList.contains('dim')), false, 'Oxygen should match Arabic plain-alif search');
   await arabicSearch.fill('عنصر-غير-موجود');
   assert.equal(await page.locator('.grid .tile:not(.dim)').count(), 0, 'an unmatched Arabic query should show no active tiles');
   assert.equal((await page.locator('#search-status').innerText()).trim(), '0 نتيجة', 'Arabic empty search should announce zero results');
